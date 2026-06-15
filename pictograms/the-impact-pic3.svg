@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 56">
+  <!-- Trash can / remove icon -->
+  <circle cx="28" cy="28" r="28" fill="#2F006D"/>
+  <!-- Lid handle -->
+  <rect x="24" y="12" width="8" height="4" rx="2" fill="white"/>
+  <!-- Lid -->
+  <rect x="15" y="15" width="26" height="5" rx="2.5" fill="white"/>
+  <!-- Body -->
+  <rect x="17" y="21" width="22" height="22" rx="3" fill="white"/>
+  <!-- Vertical stripes -->
+  <rect x="23" y="24" width="2.5" height="16" rx="1.25" fill="#2F006D" opacity="0.2"/>
+  <rect x="26.75" y="24" width="2.5" height="16" rx="1.25" fill="#2F006D" opacity="0.2"/>
+  <rect x="30.5" y="24" width="2.5" height="16" rx="1.25" fill="#2F006D" opacity="0.2"/>
+</svg>

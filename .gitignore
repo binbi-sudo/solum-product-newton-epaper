@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 작업용 파일 (배포 불필요)
+claude-code-prompt.md
+site-rebuild-prompt.md
+
+# 기타
+*.log
+.env
