@@ -13,4 +13,4 @@ jobs:
         run: npx vercel deploy --prod --yes --token=${{ secrets.VERCEL_TOKEN }}
         env:
           VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
-          VERCEL_PROJECT_ID: prj_QNnGh3OpfSJ4D2wZkPQ3VJlm01Ic
+          VERCEL_PROJECT_ID: prj_NhterrQ1t2BhfHcctKvXrV75TzSg
