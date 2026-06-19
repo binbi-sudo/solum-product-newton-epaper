@@ -125,6 +125,7 @@ a{color:inherit;text-decoration:none}
 .hero-logo-img{width:clamp(630px,85vw,1170px);height:auto;display:block}
 .hero-h{font-size:clamp(2rem,3.6vw,4.4rem);font-weight:800;line-height:1.07;letter-spacing:-.03em;color:var(--ink);margin-bottom:1.2rem}
 .hero-h em{font-style:normal;color:var(--purple)}
+#tif-h em{font-style:normal;color:var(--purple)}
 .hero-sub{font-size:clamp(.95rem,1.2vw,1.15rem);color:var(--muted);line-height:1.7;margin-bottom:0}
 .hero-sub strong{color:var(--ink);font-weight:600}
 .hero-thumb-row{display:flex;gap:12px;margin-top:1.5rem;margin-bottom:0}
@@ -162,7 +163,7 @@ a{color:inherit;text-decoration:none}
 .opp-source-link{font-size:.72rem;color:var(--muted);text-decoration:underline;opacity:.6;transition:opacity .2s}
 .opp-source-link:hover{opacity:1}
 .opp-source-sep{font-size:.72rem;color:var(--muted);opacity:.35}
-.opp-insight{max-width:700px;text-align:center;color:var(--muted);line-height:1.8;font-size:clamp(1rem,1.3vw,1.15rem);margin:0 auto 2rem}
+.opp-insight{text-align:center;color:var(--muted);line-height:1.8;font-size:clamp(1rem,1.3vw,1.15rem);margin:0 auto 2rem}
 @media(max-width:640px){.opp-chart-grid{grid-template-columns:80px 1fr 1fr;gap:10px 12px}.opp-row-label{font-size:.78rem}.opp-bar{min-width:2.2rem;padding:0 .5rem}.opp-bar-pct{font-size:.72rem}}
 
 /* ════════════════
@@ -184,19 +185,6 @@ a{color:inherit;text-decoration:none}
    첫 번째 카드 amber/gold 강조
 ════════════════ */
 #usecases{background:var(--white);padding:var(--spy) 0}
-.uc-lead{color:var(--muted);margin:1rem 0 3rem;font-size:clamp(1rem,1.4vw,1.2rem);line-height:1.8;max: width 100%;}
-.uc-cards{display:flex;flex-direction:column;gap:2.5rem}
-.uc-card{background:var(--bg);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:clamp(260px,28vw,480px) 1fr;transition:transform .2s,box-shadow .2s}
-.uc-card:hover{transform:translateY(-3px);box-shadow:0 16px 48px rgba(0,0,0,.09)}
-.uc-img-box{overflow:hidden;background:var(--gray);display:flex;align-items:center;justify-content:center;position:relative;flex-shrink:0;align-self:stretch}
-.uc-img-box img{width:100%;height:100%;object-fit:cover}
-.uc-img-ph{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--light)}
-.uc-body{padding:2.5rem 3rem;display:flex;flex-direction:column;justify-content:center}
-.uc-num{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--light);margin-bottom:.8rem}
-.uc-body h3{font-size:clamp(1.4rem,2.2vw,1.9rem);font-weight:800;letter-spacing:-.02em;color:var(--ink);margin-bottom:.9rem;line-height:1.25;white-space:nowrap}
-.uc-body p{font-size:clamp(1.05rem,1.3vw,1.2rem);color:var(--muted);line-height:1.8;max-width:520px}
-.uc-tagline{margin-top:1.6rem;padding-top:1.4rem;border-top:1px solid var(--border);font-size:clamp(.95rem,1.15vw,1.05rem);font-weight:700;color:var(--ink)}
-@media(max-width:860px){.uc-card{grid-template-columns:1fr}.uc-img-box{height:240px}}
 
 /* ════════════════
    S4. IMPACT — .imp- classes
@@ -262,8 +250,10 @@ a{color:inherit;text-decoration:none}
 .imp-step-label{font-size:.72rem;font-weight:600;color:var(--muted);text-align:center}
 /* Store compare layout (Row 2) */
 .imp-store-compare{display:flex;align-items:stretch;gap:0;width:100%}
-.imp-store-side{flex:1;display:flex;align-items:center;justify-content:center;padding:1.5rem 1.2rem;background:var(--bg)}
+.imp-store-side{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:1.5rem 1.2rem;background:var(--bg)}
 .imp-store-side img{width:100%;height:auto;display:block}
+.imp-store-label-head{font-size:.75rem;font-weight:700;color:var(--ink);text-align:center;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.25rem}
+.imp-store-label-sub{font-size:.75rem;font-weight:600;color:var(--light);text-align:center;letter-spacing:.06em;text-transform:uppercase;margin-bottom:.75rem}
 .imp-store-arrow{display:flex;align-items:center;justify-content:center;flex-shrink:0;padding:0 .5rem;background:var(--bg)}
 .imp-store-arrow-circle{width:34px;height:34px;border-radius:50%;background:var(--purple);display:flex;align-items:center;justify-content:center}
 .imp-store-row{grid-template-columns:1fr 2fr;min-height:420px}
@@ -323,6 +313,7 @@ a{color:inherit;text-decoration:none}
 .field-currency .currency-symbol{position:absolute;left:.9rem;top:50%;transform:translateY(-50%);font-size:1rem;font-weight:600;color:var(--muted);pointer-events:none}
 .field-currency input{padding-left:2.2rem}
 .field input:focus{border-color:var(--yellow-dark);background:var(--white)}
+.field input::placeholder{color:var(--light);font-weight:400}
 .roi-divider{border:none;border-top:1px solid var(--border);margin:.4rem 0}
 .roi-card{background:var(--white);border-radius:var(--r);padding:2.5rem;border:1px solid #DDD099;box-shadow:0 16px 48px rgba(212,160,23,.12);display:flex;flex-direction:column}
 .roi-card-tag{font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:2rem}
@@ -509,8 +500,8 @@ footer{background:var(--purple-dark);border-top:1px solid rgba(255,255,255,.06);
         <div class="nav-download-menu" id="download-menu">
           <!-- 파일 추가 시 아래 형식으로 복사해서 붙여넣기 -->
           <div class="nav-download-item">
-            <span>Newton E-Paper 32INCH Product Brief</span>
-            <a href="design-guide/Newton%20E-Paper%2032INCH%20Product%20Brief.pdf" download class="nav-download-icon">
+            <span>[Product Brief] Newton E-Paper 32_260619</span>
+            <a href="design-guide/%5BProduct%20Brief%5D%20Newton%20E-Paper%2032_260619.pdf" download class="nav-download-icon">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             </a>
           </div>
@@ -541,8 +532,8 @@ footer{background:var(--purple-dark);border-top:1px solid rgba(255,255,255,.06);
   <div class="nav-mobile-download">
     <div class="nav-mobile-download-label">Download</div>
     <!-- 파일 추가 시 아래 형식으로 복사해서 붙여넣기 -->
-    <a href="design-guide/Newton%20E-Paper%2032INCH%20Product%20Brief.pdf" download class="nav-mobile-download-item">
-      <span>Newton E-Paper 32INCH Product Brief</span>
+    <a href="design-guide/%5BProduct%20Brief%5D%20Newton%20E-Paper%2032_260619.pdf" download class="nav-mobile-download-item">
+      <span>[Product Brief] Newton E-Paper 32_260619</span>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
     </a>
   </div>
@@ -715,7 +706,7 @@ footer{background:var(--purple-dark);border-top:1px solid rgba(255,255,255,.06);
 <section id="usecases" style="background:var(--white);padding:var(--spy) 0">
   <div class="inner">
     <span class="tag tag--purple rv" id="impact-tag">The Impact</span>
-    <h2 class="sec-h2 rv" id="impact-h">Monetize every space.</h2>
+    <h2 class="sec-h2 rv" id="impact-h" style="margin-bottom:1.2rem">1. Monetize every space.</h2>
     <p class="rv" id="impact-lead">High-traffic spaces that were too costly for digital signage and too inflexible for paper — don't leave them unmonetized. <br>Every wall, every aisle, every surface — now ad inventory.</p>
 
     <!-- ── BLOCK 1: Product specs + 3 space types ── -->
@@ -774,7 +765,7 @@ footer{background:var(--purple-dark);border-top:1px solid rgba(255,255,255,.06);
 
     <!-- ── BLOCK 2: Place Without Limits ── -->
     <div class="imp-block">
-      <h3 class="imp-sub-h rv" id="imp-place-h">Place without limits.</h3>
+      <h3 class="imp-sub-h rv" id="imp-place-h">2. Place without limits.</h3>
       <p class="imp-sub-lead rv" id="imp-place-lead">Mount it, move it, remount it — with standard VESA and a range of accessories, you can create ad placements wherever your next opportunity is.</p>
       <div class="imp-mount-grid rv">
         <div class="imp-mount-item">
@@ -824,7 +815,7 @@ footer{background:var(--purple-dark);border-top:1px solid rgba(255,255,255,.06);
 
     <!-- ── BLOCK 3: Digitize Every Print ── -->
     <div class="imp-block">
-      <h3 class="imp-sub-h rv" id="imp-digit-h">Digitize every print.</h3>
+      <h3 class="imp-sub-h rv" id="imp-digit-h">3. Digitize every print.</h3>
       <p class="imp-sub-lead rv" id="imp-digit-lead">What used to take days of printing and manual labor now takes a single upload — with the flexibility to rotate ads by hour, by season, or by store.</p>
 
       <!-- Row 1: text left, before/after compare right -->
@@ -896,6 +887,8 @@ footer{background:var(--purple-dark);border-top:1px solid rgba(255,255,255,.06);
         </div>
         <div class="imp-store-compare">
           <div class="imp-store-side">
+            <div class="imp-store-label-head" id="imp-store1-title">Before</div>
+            <div class="imp-store-label-sub" id="imp-store1-sub">Manual rollout store by store</div>
             <img src="pictograms/the-impact-before.svg" alt="Before: Manual rollout store by store">
           </div>
           <div class="imp-store-arrow">
@@ -907,6 +900,8 @@ footer{background:var(--purple-dark);border-top:1px solid rgba(255,255,255,.06);
             </div>
           </div>
           <div class="imp-store-side">
+            <div class="imp-store-label-head" id="imp-store2-title">Newton E-Paper</div>
+            <div class="imp-store-label-sub" id="imp-store2-sub">One upload, every store, instantly</div>
             <img src="pictograms/the-impact-now.svg" alt="Now: One upload, every store, instantly">
           </div>
         </div>
@@ -967,7 +962,7 @@ footer{background:var(--purple-dark);border-top:1px solid rgba(255,255,255,.06);
 
     <!-- ── BLOCK 4: From Attention to Purchase ── -->
     <div class="imp-block">
-      <h3 class="imp-sub-h rv" id="imp-shelf-h3">Build a trustworthy shelf.</h3>
+      <h3 class="imp-sub-h rv" id="imp-shelf-h3">4. Build a trustworthy shelf.</h3>
       <div class="imp-shelf-card rv">
 
         <!-- Header -->
@@ -1073,7 +1068,7 @@ footer{background:var(--purple-dark);border-top:1px solid rgba(255,255,255,.06);
 <div style="background:var(--white);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:2rem 0">
   <div class="inner" style="display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap">
     <p id="spec-cta-p" style="font-size:clamp(1rem,1.3vw,1.1rem);color:var(--muted);margin:0">Want the full technical specifications before running the numbers?</p>
-    <a id="spec-cta-dl" href="design-guide/Newton%20E-Paper%2032INCH%20Product%20Brief.pdf" download
+    <a id="spec-cta-dl" href="design-guide/%5BProduct%20Brief%5D%20Newton%20E-Paper%2032_260619.pdf" download
        style="display:inline-flex;align-items:center;gap:.5rem;font-size:.95rem;font-weight:600;color:var(--purple);border:1.5px solid var(--purple);border-radius:50px;padding:.55rem 1.3rem;white-space:nowrap;transition:all .2s;text-decoration:none"
        onmouseover="this.style.background='var(--purple)';this.style.color='#fff'"
        onmouseout="this.style.background='transparent';this.style.color='var(--purple)'">
@@ -1097,37 +1092,37 @@ footer{background:var(--purple-dark);border-top:1px solid rgba(255,255,255,.06);
         <div class="roi-inputs-title">Installation</div>
         <div class="field">
           <label>Number of displays to install (per store)</label>
-          <input type="number" id="i-disp" value="10" min="1" oninput="calc()">
+          <input type="number" id="i-disp" min="1" placeholder="Enter a number" oninput="calc()">
         </div>
         <div class="field">
           <label>Number of stores</label>
-          <input type="number" id="i-stor" value="10" min="1" oninput="calc()">
+          <input type="number" id="i-stor" min="1" placeholder="Enter a number" oninput="calc()">
         </div>
         <div class="field">
           <label>Device price per unit</label>
           <div class="field-currency">
             <span class="currency-symbol" id="sym-device">$</span>
-            <input type="number" id="i-price" value="550" min="0" step="10" oninput="calc()">
+            <input type="number" id="i-price" min="0" step="10" placeholder="Enter a number" oninput="calc()">
           </div>
         </div>
         <div class="field">
           <label>Software subscription (per device / month)</label>
           <div class="field-currency">
             <span class="currency-symbol" id="sym-sub">$</span>
-            <input type="number" id="i-sub" value="5" min="0" step="0.50" oninput="calc()">
+            <input type="number" id="i-sub" min="0" step="0.50" placeholder="Enter a number" oninput="calc()">
           </div>
         </div>
         <hr class="roi-divider">
         <div class="roi-inputs-title">Ad Revenue</div>
         <div class="field">
           <label>Daily ad slots per display</label>
-          <input type="number" id="i-slot" value="3" min="1" max="24" oninput="calc()">
+          <input type="number" id="i-slot" min="1" max="24" placeholder="Enter a number" oninput="calc()">
         </div>
         <div class="field">
           <label>Ad rate per slot</label>
           <div class="field-currency">
             <span class="currency-symbol" id="sym-rate">$</span>
-            <input type="number" id="i-rate" value="1.50" min="0" step="0.10" oninput="calc()">
+            <input type="number" id="i-rate" min="0" step="0.10" placeholder="Enter a number" oninput="calc()">
           </div>
         </div>
       </div>
@@ -1267,15 +1262,15 @@ footer{background:var(--purple-dark);border-top:1px solid rgba(255,255,255,.06);
         <div class="eco-list">
           <div class="eco-item">
             <div class="eco-ic">⚡</div>
-            <div class="eco-item-text"><strong>0.00W standby</strong>No continuous electricity consumption</div>
+            <div class="eco-item-text"><strong>0.00W standby</strong> — no continuous electricity consumption</div>
           </div>
           <div class="eco-item">
             <div class="eco-ic">🔌</div>
-            <div class="eco-item-text"><strong>No power cable</strong>No ongoing electrical infrastructure required</div>
+            <div class="eco-item-text"><strong>No power cable</strong> — no ongoing electrical infrastructure required</div>
           </div>
           <div class="eco-item">
             <div class="eco-ic">♻️</div>
-            <div class="eco-item-text"><strong>Replaces paper posters</strong>Print waste and delivery logistics eliminated</div>
+            <div class="eco-item-text"><strong>Replaces paper posters</strong> — print waste and delivery logistics eliminated</div>
           </div>
         </div>
       </div>
@@ -1367,21 +1362,25 @@ const T = {
     nav_tech:  'Technology',
     nav_cta:   'Contact us',
     /* HERO */
-    hero_tag:  'Newton E-Paper 32" — SOLUM Retail Media System',
-    hero_h:    'Turn your poster walls<br>into <em>ad revenue.</em>',
-    hero_sub:  'Newton E-Paper 32" — a cable-free, battery-powered digital display<br>that turns static poster space into <strong>monetizable advertising inventory.</strong>',
+    hero_h:    'Unlock new ad revenue <br>across <em>every space</em> <br>in your store.',
+    hero_sub:  'What if your store had far more ad space than you think? <br>No wiring, no printing, no permanent installation. <br><strong>Just place Newton E-Paper 32" — and that space starts working for you.</strong>',
     hero_btn1: 'Contact us',
     hero_btn2: 'See what you can earn →',
-    pill1: 'Zero Power, Zero Running Cost',
-    pill2: 'Over 1 Year on A Single Charge',
-    pill3: 'Ultra-light at Just 2.3kg',
-    pill4: 'Simple Wire-free Setup',
-    spec1: '16.4 mm thin', spec2: '12.4 mm bezel', spec3: '1440 × 2560 px', spec4: 'VESA 200×200',
+    /* THIS IS FOR */
+    tif_tag:    'What Newton E-Paper 32" is for',
+    tif_h:      'Exactly the space where brands need to be.',
+    tif_p1:     'Brands want to outshine competitors at the shelf — with more visibility, more information, and more control. Newton E-Paper 32" makes it possible. An ultra-low-power digital POP that covers every gray zone in your store.',
+    tif_p3:     'It gives brands a flexible, remotely managed digital ad unit right where they need it most. And it gives retailers a new revenue stream from space they already own — but haven\'t monetized yet.',
+    tif_n1_label: 'Brands & CPG',
+    tif_n1_sub:   'Need to stand out at the shelf.',
+    tif_n2_sub:   'The missing piece in your in-store media mix.',
+    tif_n3_label: 'Retailers',
+    tif_n3_sub:   'Already own the space. Now own the revenue.',
     /* OPPORTUNITY */
     opp_tag:         'The Opportunity',
-    opp_h:           'Unlock underused space across the store.',
-    opp_col_instore: 'In-Store',
-    opp_col_online:  'Online',
+    opp_h:           'The gap is the opportunity.',
+    opp_col_instore: 'In-Store Retail',
+    opp_col_online:  'Online Retail',
     opp_row1:        'Consumer Spending',
     opp_row2:        'Retail Media Budget',
     opp_src1:        'Source: Capital One Shopping',
@@ -1397,30 +1396,63 @@ const T = {
     prob2_h:      "Digital signage: costly, complex, and hard to scale",
     prob2_p:      'Displays require power, installation, and ongoing maintenance. High-traffic retail spaces without electrical infrastructure often remain unused.',
     prob_verdict: 'But what if a new display could let you run ads <br><em>effortlessly — anywhere in your store?</em>',
-    /* USE CASES */
-    uc_tag:  'Use Cases',
-    uc_h:    'Activate every poster space — and turn it into revenue.',
-    uc_lead: 'At the exact moment customers need information. Engaging content, always within reach.',
-    uc1_badge: 'New Revenue',
-    uc1_num: '01', uc1_h: 'Brand & CPG advertising',
-    uc1_p:   'Brands already want space next to their products. Newton E-Paper 32" turns those spots into digital ad units — remotely managed and campaign-ready. Turn existing brand partnerships into recurring advertising revenue.',
-    uc1_tag: 'Turning brand partnerships into ad revenue.',
-    uc2_num: '02', uc2_h: 'Weekly promo flyers',
-    uc2_p:   'Replace printed weekly flyers with a single remote update. Deliver promotions at the right moment — while eliminating print, delivery, and manual replacement costs.',
-    uc2_tag: 'Weekly promotions without print costs.',
-    uc3_num: '03', uc3_h: 'Membership & seasonal campaigns',
-    uc3_p:   'Push identical content to every store simultaneously from HQ. New member benefits go live on day one — everywhere, without shipping a single poster.',
-    uc3_tag: 'Centralized updates across every store.',
-    uc4_num: '04', uc4_h: 'End-caps & unpowered shelves',
-    uc4_p:   'End-caps deliver some of the highest ad value in retail — but rarely have power access. With a standard VESA mount, Newton E-Paper 32" installs quickly and flexibly across a wide range of retail spaces.',
-    uc4_tag: 'Digitize high-value promotional space.',
-    uc5_num: '05', uc5_h: 'Entrances, escalators & parking',
-    uc5_p:   'High-traffic but hard to wire. At 2.3 kg and battery-powered, deploy displays wherever customer traffic is highest. Relocate between seasons without additional electrical infrastructure.',
-    uc5_tag: 'High-traffic. No wiring. No limits.',
+    /* IMPACT */
+    imp_tag:       'The Impact',
+    imp_h:         '1. Monetize every space.',
+    imp_lead:      "High-traffic spaces that were too costly for digital signage and too inflexible for paper — don't leave them unmonetized. <br>Every wall, every aisle, every surface — now ad inventory.",
+    imp_spec1:     '<strong>16.4 mm slim.</strong> Fits any space.',
+    imp_spec2:     '<strong>Just 2.3 kg.</strong> Place it anywhere.',
+    imp_spec3:     '<strong>Battery-powered.</strong> No wiring needed.',
+    imp_space1_h:  'Where wiring was never an option',
+    imp_space1_p:  'Entrances, escalators, parking areas, etc.',
+    imp_space2_h:  'Where heavy screens were a safety risk',
+    imp_space2_p:  'Glass walls, overhead endcaps, checkout zones, etc.',
+    imp_space3_h:  'Where layouts change constantly',
+    imp_space3_p:  'Island fixtures, promotional shelves, etc.',
+    imp_place_h:   '2. Place without limits.',
+    imp_place_lead:'Mount it, move it, remount it — with standard VESA and a range of accessories, you can create ad placements wherever your next opportunity is.',
+    imp_mount1:    'Ceiling Mount',
+    imp_mount2:    'Easel Stand',
+    imp_mount3:    'Floor Stand',
+    imp_mount4:    'Endcap Mount',
+    imp_mount5:    'Top Mount',
+    imp_mount6:    'Shelf-edge Mount',
+    imp_digit_h:   '3. Digitize every print.',
+    imp_digit_lead:'What used to take days of printing and manual labor now takes a single upload — with the flexibility to rotate ads by hour, by season, or by store.',
+    imp_row1_h:    'Weekly brand promotions, simplified.',
+    imp_row1_p:    'No more printing, hanging, and tearing down posters every week. Just upload once — done.',
+    imp_col_paper: 'paper',
+    imp_step_print:  'Print',
+    imp_step_attach: 'Attach',
+    imp_step_remove: 'Remove',
+    imp_step_upload: 'Upload',
+    imp_row2_h:    'Consistent content across every store.',
+    imp_row2_p:    'Rolling out promotions to every location used to take days. Now update all stores at once — from one dashboard.',
+    imp_store1_title: 'Before',
+    imp_store1_sub:   'Manual rollout store by store',
+    imp_store2_title: 'Newton E-Paper',
+    imp_store2_sub:   'One upload, every store, instantly',
+    imp_row3_h:    'Activate multi-slot ads from one display',
+    imp_row3_p:    'One screen, but never one message. Schedule ads on any cycle you choose — by hour, event, or season. Newton E-Paper 32" turns a single static display into a fully dynamic ad slot.',
+    imp_badge_p:   'Multiple Ads,<br>One Schedule.',
+    imp_shelf_h3:  '4. Build a trustworthy shelf.',
+    imp_shelf_h4a: 'Video Draws Customers In.',
+    imp_shelf_h4b: 'E-Paper Closes the Sale.',
+    imp_shelf_p:   'In-store video is effective at attracting attention and guiding shoppers toward your product. At the shelf, those shoppers look for information to make a confident choice. Newton E-Paper delivers that clarity — always on, at eye level, at the moment it matters.',
+    imp_fn1_tag:   'In-Store Video',
+    imp_fn1_desc:  'Captures<br>Attention',
+    imp_fn2_tag:   'Approaches Shelf',
+    imp_fn2_desc:  'Drives<br>Shelf Traffic',
+    imp_fn3_tag:   'Newton E-Paper',
+    imp_fn3_desc:  'Product Info<br>& Trust',
+    imp_fn4_tag:   'Purchase',
+    imp_fn4_desc:  'Conversion<br>Completed',
+    imp_spec_cta:  'Want the full technical specifications before running the numbers?',
+    imp_spec_dl:   'Download Spec Sheet',
     /* ROI */
     roi_tag:        'ROI Calculator',
     roi_h:          'See what Newton E-Paper 32" can earn for you.',
-    roi_lead:       'Enter your store details and see the projected impact.<br>Turn poster walls into a recurring revenue stream.',
+    roi_lead:       'Enter your store details and see the projected impact. Turn poster walls into a recurring revenue stream.',
     roi_l1:         'Number of displays to install (per store)',
     roi_l2:         'Number of stores',
     roi_l4:         'Device price per unit',
@@ -1435,7 +1467,10 @@ const T = {
     roi_out5:       'Hardware investment',
     roi_out6:       'Payback period',
     roi_note:       'Estimates based on industry-average ad rates. For illustrative purposes only. Actual results may vary depending on ad sales conditions.',
+    roi_ph:         'Enter a number',
     roi_btn:        'Contact us',
+    roi_install:   'Installation',
+    roi_adrev:     'Ad Revenue',
     /* HOW */
     how_tag:    'How It Works',
     how_h:      'Manage every display from your phone or browser.',
@@ -1447,170 +1482,139 @@ const T = {
     how3_h: 'Roll out campaigns chain-wide',
     how3_p: 'One action deploys to every display in every store. Unified promotions go live simultaneously, nationwide.',
     how_dash_h: 'Full visibility across every store.',
-    how_dash_p: 'The Aims dashboard gives HQ real-time status on every display —<br>network connection, battery level, recent update history, and active content — all in one view.',
+    how_dash_p: 'The Aims dashboard gives HQ real-time status on every display — network connection, battery level, recent update history, and active content — all in one view.',
     app_item1: 'Network status per display — connected, offline, low battery',
     app_item2: 'Content log — who updated what, when, on which display',
     app_item3: 'Scheduled deployment — queue campaigns in advance',
     app_item4: 'Multi-store grouping — manage regions independently',
     mode1_tag: 'Local Mode',
     mode1_h:   'BLE + NFC — no Aims account required',
-    mode1_p:   'Ideal for small operators. Bluetooth and NFC-based control,<br>no cloud account needed. Full content management without additional infrastructure.',
+    mode1_p:   'Ideal for small operators. Bluetooth and NFC-based control, no cloud account needed. Full content management without additional infrastructure.',
     mode2_tag: 'Business Mode',
     mode2_h:   'Aims SaaS — multi-store management',
-    mode2_p:   'Existing SOLUM ESL customers connect instantly with zero additional infrastructure.<br>Dashboard-based control, remote deployment, full audit logging across all locations.',
+    mode2_p:   'Existing SOLUM ESL customers connect instantly with zero additional infrastructure. Dashboard-based control, remote deployment, full audit logging across all locations.',
     /* TECH */
     tech_tag:   'Technology & Sustainability',
     tech_h:     'The engineering behind the efficiency.',
-    tech_lead:  "~400 days of battery life isn't a marketing claim.<br>It's the result of SOLUM's proprietary display technology — verified performance that redefines what's operationally possible in retail.",
+    tech_lead:  "~400 days of battery life isn't a marketing claim. It's the result of SOLUM's proprietary display technology — verified performance that redefines what's operationally possible in retail.",
     tech1_h:    'Battery Efficiency — Backed by ESL leadership',
-    tech1_p:    "SOLUM’s advanced display engineering stabilizes EPD images more than twice as fast as conventional methods.",
+    tech1_p:    "SOLUM’s advanced display engineering stabilizes EPD images more than twice as fast as conventional methods — approximately 40 seconds versus 83 seconds — while using 30%+ less power. That combination enables ~400-day battery life at scale.",
     tech_stat1: 'faster image optimization (≈40s vs 83s)',
     tech_stat2: 'higher power efficiency',
     tech2_h:    'Sustainability — three measurable contributions',
-    tech2_p:    'Newton reduces environmental impact in ways<br>that can be reported against retailer ESG commitments.',
-    eco1: 'standby — no continuous electricity consumption',
-    eco2: 'No power cable — no ongoing electrical infrastructure required',
-    eco3: 'Replaces paper posters — print waste and delivery logistics eliminated',
-    reddot_h:   'Red Dot Design Award 2026',
+    tech2_p:    'Newton reduces environmental impact in ways that can be reported against retailer ESG commitments.',
+    eco1: '<strong>0.00W standby</strong> — no continuous electricity consumption',
+    eco2: '<strong>No power cable</strong> — no ongoing electrical infrastructure required',
+    eco3: '<strong>Replaces paper posters</strong> — print waste and delivery logistics eliminated',
     reddot_p:   'Recognised for functionality, aesthetics, usability, and sustainability —<br>the four criteria that matter in retail environments.',
-    tech_close: '<em>Unlock new value across every space in your store.</em>',
+    tech_close: 'Unlock new value across every space in your store.',
     /* CTA */
     cta_h:   'Ready to put your walls to <em>work?</em>',
-    cta_sub: "Talk to a SOLUM specialist. We'll map Newton to your store footprint,<br>walk through the onboarding timeline, and show you the revenue potential for your network.",
-    cta_ph1: 'First name', cta_ph2: 'Last name', cta_ph3: 'Work email',
-    cta_ph4: 'Company',   cta_ph5: 'Number of stores',
-    cta_sel0: 'Primary interest',
-    cta_sel1: 'Brand & CPG ad revenue',
-    cta_sel2: 'Operational cost reduction',
-    cta_sel3: 'Both',
-    cta_ph6: 'Tell us about your store network and current in-store media setup...',
-    cta_btn: 'Send enquiry',
-    /* THIS IS FOR */
-    tif_tag:    'What Newton E-Paper 32" is for',
-    tif_h:      'Exactly the space where brands need to be.',
-    tif_p1:     'Brands want to outshine competitors at the shelf — with more visibility, more information, and more control. Newton E-Paper 32" makes it possible. An ultra-low-power digital POP that covers every gray zone in your store.',
-    tif_p3:     'It gives brands a flexible, remotely managed digital ad unit right where they need it most. And it gives retailers a new revenue stream from space they already own — but haven\'t monetized yet.',
-    tif_n1_label: 'Brands & CPG',
-    tif_n1_sub:   'Need to stand out at the shelf.',
-    tif_n2_sub:   'The missing piece in your in-store media mix.',
-    tif_n3_label: 'Retailers',
-    tif_n3_sub:   'Already own the space. Now own the revenue.',
-    /* IMPACT */
-    imp_tag:       'The Impact',
-    imp_h:         'Monetize every space.',
-    imp_lead:      "High-traffic spaces that were too costly for digital signage and too inflexible for paper — don't leave them unmonetized. <br>Every wall, every aisle, every surface — now ad inventory.",
-    imp_spec1:     '<strong>16.4 mm slim.</strong> Fits any space.',
-    imp_spec2:     '<strong>Just 2.3 kg.</strong> Place it anywhere.',
-    imp_spec3:     '<strong>Battery-powered.</strong> No wiring needed.',
-    imp_space1_h:  'Where wiring was never an option',
-    imp_space1_p:  'Entrances, escalators, parking areas, etc.',
-    imp_space2_h:  'Where heavy screens were a safety risk',
-    imp_space2_p:  'Glass walls, overhead endcaps, checkout zones, etc.',
-    imp_space3_h:  'Where layouts change constantly',
-    imp_space3_p:  'Island fixtures, promotional shelves, etc.',
-    imp_place_h:   'Place without limits.',
-    imp_place_lead:'Mount it, move it, remount it — with standard VESA and a range of accessories, you can create ad placements wherever your next opportunity is.',
-    imp_mount1:    'Ceiling Mount',
-    imp_mount2:    'Easel Stand',
-    imp_mount3:    'Floor Stand',
-    imp_mount4:    'Endcap Mount',
-    imp_mount5:    'Top Mount',
-    imp_mount6:    'Shelf-edge Mount',
-    imp_digit_h:   'Digitize every print.',
-    imp_digit_lead:'What used to take days of printing and manual labor now takes a single upload — with the flexibility to rotate ads by hour, by season, or by store.',
-    imp_row1_h:    'Weekly brand promotions, simplified.',
-    imp_row1_p:    'No more printing, hanging, and tearing down posters every week. Just upload once — done.',
-    imp_col_paper: 'paper',
-    imp_step_print:  'Print',
-    imp_step_attach: 'Attach',
-    imp_step_remove: 'Remove',
-    imp_step_upload: 'Upload',
-    imp_row2_h:    'Consistent content across every store.',
-    imp_row2_p:    'Rolling out promotions to every location used to take days. Now update all stores at once — from one dashboard.',
-    imp_row3_h:    'Activate multi-slot ads from one display',
-    imp_row3_p:    'One screen, but never one message. Schedule ads on any cycle you choose — by hour, event, or season. Newton E-Paper 32" turns a single static display into a fully dynamic ad slot.',
-    imp_badge_p:   'Multiple Ads,<br>One Schedule.',
-    imp_shelf_h3:  'Build a trustworthy shelf.',
-    imp_shelf_h4a: 'Video Draws Customers In.',
-    imp_shelf_h4b: 'E-Paper Closes the Sale.',
-    imp_shelf_p:   'In-store video is effective at attracting attention and guiding shoppers toward your product. At the shelf, those shoppers look for information to make a confident choice. Newton E-Paper delivers that clarity — always on, at eye level, at the moment it matters.',
-    imp_fn1_tag:   'In-Store Video',
-    imp_fn1_desc:  'Captures<br>Attention',
-    imp_fn2_tag:   'Approaches Shelf',
-    imp_fn2_desc:  'Drives<br>Shelf Traffic',
-    imp_fn3_tag:   'Newton E-Paper',
-    imp_fn3_desc:  'Product Info<br>& Trust',
-    imp_fn4_tag:   'Purchase',
-    imp_fn4_desc:  'Conversion<br>Completed',
-    imp_spec_cta:  'Want the full technical specifications before running the numbers?',
-    imp_spec_dl:   'Download Spec Sheet',
-    roi_install:   'Installation',
-    roi_adrev:     'Ad Revenue',
+    cta_sub: "Talk to a SOLUM specialist. We'll map Newton to your store footprint, walk through the onboarding timeline, and show you the revenue potential for your network.",
+    cta_btn: 'Contact us',
+
   },
 
   ko: {
     /* NAV */
-    nav_opp:  '기회',
-    nav_uc:   '활용 사례',
-    nav_roi:  'ROI',
-    nav_how:  '작동 방식',
-    nav_tech: '기술',
-    nav_cta:  '문의하기',
+    nav_opp:   'Opportunity',
+    nav_uc:    'Use Cases',
+    nav_roi:   'ROI',
+    nav_how:   'How It Works',
+    nav_tech:  'Technology',
+    nav_cta:   'Contact us',
     /* HERO */
-    hero_tag:  'Newton E-Paper 32" — SOLUM 리테일 미디어 시스템',
-    hero_h:    '포스터 벽을<br><em>광고 수익으로</em> 전환하세요.',
-    hero_sub:  'Newton E-Paper 32"는 케이블 없이, 배터리로 구동되는 디지털 디스플레이입니다.<br>기존의 정적인 포스터 공간을 <strong>수익 창출이 가능한 광고 인벤토리</strong>로 전환합니다.',
+    hero_h:    '매장의 모든 공간,<br><em>새로운 수익의 기회로.</em>',
+    hero_sub:  'Newton E-Paper 32"는 케이블 없이 배터리만으로 구동되는 디지털 디스플레이입니다.<br>기존의 정적인 포스터 공간을 <strong>수익 창출이 가능한 광고 인벤토리</strong>로 전환해보세요.',
     hero_btn1: '문의하기',
     hero_btn2: '예상 수익 확인하기 →',
-    pill1: '전력 소비 없음, 운영 비용 없음',
-    pill2: '1회 충전으로 1년 이상 사용',
-    pill3: '단 2.3kg의 초경량 설계',
-    pill4: '간편한 무선 설치',
-    spec1: '두께 16.4mm', spec2: '베젤 12.4mm', spec3: '1440 × 2560 px', spec4: 'VESA 200×200',
+    /* THIS IS FOR */
+    tif_tag:    'THIS IS FOR',
+    tif_h:      '브랜드와 CPG가 <br> 오프라인 매장에서 찾던 <br><em>바로 그 공간.</em>',
+    tif_p1:     '오프라인 리테일 매대는 여러 브랜드사가 경쟁하는 공간입니다. 따라서 브랜드사와 CPG는 고객이 구매를 결정하는 가장 중요한 위치인 매대에서, 높은 가시성, 더 많은 정보, 확실한 광고 송출을 원합니다.<strong> Newton E-Paper 32"는 브랜드가 원하던 바로 그 공간에서 광고를 가능하게 합니다.</strong>',
+    tif_p3:     '가볍고 슬림한 디자인과, 파워케이블 필요없는 배터리 작동 방식으로 매대 근처 어디든 설치해보세요. 브랜드에게는 가장 필요한 곳에서 유연하게 원격 관리되는 디지털 광고 매체를, 리테일러에게는 기존 공간을 활용한 새로운 광고 수익원을 제공합니다.',
+    tif_n1_label: '브랜드 & CPG',
+    tif_n1_sub:   '매대에서 경쟁 우위를 확보해야 합니다.',
+    tif_n2_sub:   '매장 광고를 완성하는 새로운 유형의 디스플레이.',
+    tif_n3_label: '리테일러',
+    tif_n3_sub:   '공간은 이미 보유 중. 이제 수익을 만드세요.',
     /* OPPORTUNITY */
-    opp_tag:         '기회',
-    opp_h:           '매장 곳곳의 미활용 공간을 수익화하세요.',
+    opp_tag:         'THE OPPORTUNITY',
+    opp_h:           '매장 곳곳의 숨은 공간을 수익으로 바꾸세요',
     opp_col_instore: '오프라인 매장',
     opp_col_online:  '온라인',
-    opp_row1:        '소비자 지출',
-    opp_row2:        '리테일 미디어 예산',
+    opp_row1:        '소비자 지출 (Global)',
+    opp_row2:        '리테일 미디어 수익 (Global)',
     opp_src1:        '출처: Capital One Shopping',
     opp_src2:        '출처: Adtelligent',
     opp_verdict:     '리테일의 <em>잠재된 수익</em>.',
-    opp_insight:     '오프라인 매장은 전체 소비자 지출의 <strong>80%</strong>를 차지하지만, 리테일 미디어 예산의 <strong>0.5%</strong>만이 배정되고 있습니다. 이 공간을 광고 인벤토리로 전환하는 리테일러가 브랜드 광고 예산을 선점하게 됩니다.',
+    opp_insight:     '오프라인 매장은 전체 소비자 지출의 <strong>80%</strong>를 차지하지만, 리테일 미디어 예산은 단 <strong>0.5%</strong>에 불과합니다. <br>이 공간을 광고 인벤토리로 전환하는 리테일러가 브랜드 광고 예산을 선점합니다.',
     /* PROBLEM */
-    prob_tag:     '문제점',
-    prob_h:       '변화를 가로막아 온 것은 무엇일까요?',
+    prob_tag:     'THE PROBLEM',
+    prob_h:       '왜 아직 활용되지 못했을까요?',
     prob_lead:    '오프라인 광고는 수십 년간 종이 포스터와 디지털 사이니지에 의존해 왔습니다.<br>두 방식 모두 잠재적 광고 공간을 활용하지 못한 채 남겨두고 있습니다.',
     prob1_h:      '종이 포스터: 관리 부담이 크고 유연성이 낮습니다',
     prob1_p:      '모든 프로모션마다 인쇄, 물류, 수동 설치가 필요합니다. 포스터는 쉽게 훼손되고 노후화되어 지속적인 운영 부담을 야기합니다.',
     prob2_h:      '디지털 사이니지: 비용이 높고 확장이 어렵습니다',
-    prob2_p:      '디스플레이는 전원 연결, 설치, 지속적인 유지보수가 필요합니다. 전기 인프라가 없는 고유동 매장 공간은 광고 공간으로 활용되지 못하는 경우가 많습니다.',
-    prob_verdict: '하지만 <em>전원이나 공사 없이도 매장 어디서나 광고를 손쉽게 운영할 수 있다면 어떨까요?</em>',
-    /* USE CASES */
-    uc_tag:  '활용 사례',
-    uc_h:    '모든 포스터 공간을 활성화하여 수익으로 전환하세요.',
-    uc_lead: '고객이 정보를 필요로 하는 바로 그 순간. 언제나 가까이 있는 매력적인 콘텐츠.',
-    uc1_badge: '신규 수익원',
-    uc1_num: '01', uc1_h: '브랜드 및 CPG 광고',
-    uc1_p:   '브랜드는 이미 자사 제품 옆 공간을 원하고 있습니다. Newton E-Paper 32"는 해당 위치를 원격 관리가 가능한 디지털 광고 유닛으로 전환합니다. 기존 브랜드 파트너십을 반복적인 광고 수익으로 전환하세요.',
-    uc1_tag: '브랜드 파트너십을 광고 수익으로 전환.',
-    uc2_num: '02', uc2_h: '주간 프로모션 전단',
-    uc2_p:   '인쇄된 주간 전단을 원격 업데이트 하나로 대체합니다. 적시에 프로모션을 전달하면서 인쇄, 배송, 교체 비용을 절감합니다.',
-    uc2_tag: '인쇄 비용 없는 주간 프로모션.',
-    uc3_num: '03', uc3_h: '멤버십 및 시즌 캠페인',
-    uc3_p:   '본사에서 전 매장에 동일한 콘텐츠를 동시에 배포합니다. 신규 멤버 혜택이 첫날부터 모든 매장에서, 포스터 배송 없이 적용됩니다.',
-    uc3_tag: '전 매장 일괄 업데이트.',
-    uc4_num: '04', uc4_h: '엔드캡 및 전원 없는 선반',
-    uc4_p:   '엔드캡은 리테일에서 가장 광고 가치가 높은 공간 중 하나이지만, 대부분 전원 접근이 어렵습니다. Newton E-Paper 32"는 표준 VESA 마운트로 다양한 매장 공간에 신속하고 유연하게 설치됩니다.',
-    uc4_tag: '고가치 프로모션 공간의 디지털화.',
-    uc5_num: '05', uc5_h: '입구, 에스컬레이터 및 주차장',
-    uc5_p:   '유동 인구가 많지만 배선이 어려운 공간입니다. 2.3kg의 경량 배터리 구동으로 고객 이동이 많은 곳에 디스플레이를 배치하세요. 추가 전기 인프라 없이 시즌마다 위치를 변경할 수 있습니다.',
-    uc5_tag: '고유동 공간. 배선 없이. 제한 없이.',
+    prob2_p:      '디스플레이는 전원 연결, 설치, 지속적인 유지보수가 필요합니다. 전기 인프라가 없는 공간은 여전히 활용되지 못하고 있습니다.',
+    prob_verdict: '하지만 <em>전원이나 공사 없이도 매장 어디서나 <br>광고를 손쉽게 운영할 수 있다면 어떨까요?</em>',
+    /* IMPACT */
+    imp_tag:       'THE IMPACT',
+    imp_h:         '1. 모든 공간을 광고 구좌로 전환',
+    imp_lead:      '디지털 사이니지로 전환하기엔 비용이 너무 높고, 종이 포스터로는 유연성이 부족했던 공간들. 수익화 가능한 공간을 더 이상 방치하지 마세요. <br>모든 벽, 모든 통로, 모든 공간이 이제 광고 인벤토리가 됩니다.',
+    imp_spec1:     '<strong>16.4mm 슬림한 두께</strong> 어떤 공간에나 어울립니다.',
+    imp_spec2:     '<strong>2.3kg 가벼운 무게</strong> 어디든 간편하게 설치할 수 있습니다.',
+    imp_spec3:     '<strong>배터리만으로 운영</strong> 복잡한 전기 공사가 불필요합니다.',
+    imp_space1_h:  '전기 공사가 부담되는 공간',
+    imp_space1_p:  '매장 입구, 에스컬레이터, 주차장 등',
+    imp_space2_h:  '무거운 디스플레이 설치가 안전상 우려되는 공간',
+    imp_space2_p:  '유리 벽면, 상단 엔드캡, 계산대 구역 등',
+    imp_space3_h:  '레이아웃이 자주 바뀌는 공간',
+    imp_space3_p:  '아일랜드 집기, 프로모션 선반 등',
+    imp_place_h:   '2. 원하는 곳 어디든, 자유롭고 유연한 배치',
+    imp_place_lead:'한번 설치하면 위치를 변경할 수 없다는 부담은 내려놓아도 좋습니다. 표준 VESA 디자인 덕분에 액세서시를 결착하기만 하면 어디서든 광고를 운영할 수 있습니다. 기회가 있는 곳이라면 어디든 유연하게 배치해보세요.',
+    imp_mount1:    '천장 마운트',
+    imp_mount2:    '이젤 스탠드',
+    imp_mount3:    '플로어 스탠드',
+    imp_mount4:    '엔드캡 마운트',
+    imp_mount5:    '상단 마운트',
+    imp_mount6:    '선반 엣지 마운트',
+    imp_digit_h:   '3. 더 빠르고 간편해진 전 매장 프로모션 배포',
+    imp_digit_lead:'며칠이 걸리던 인쇄와 수작업이 이제 단 한 번의 업로드로 해결됩니다. 시간대별, 시즌별, 매장별로 광고를 유연하게 운영할 수 있습니다.',
+    imp_row1_h:    '더 빠르고 확실한 프로모션 업데이트.',
+    imp_row1_p:    '매주 변경되는 프로모션 포스터를 인쇄하고, 부착하고, 제거하는 작업이 필요하지 않습니다. 이번주 프로모션 콘텐츠를 업로드 하기만 하세요.',
+    imp_col_paper: '종이 포스터',
+    imp_step_print:  '인쇄',
+    imp_step_attach: '부착',
+    imp_step_remove: '제거',
+    imp_step_upload: '업로드',
+    imp_row2_h:    '전 매장 프로모션 현황을 한번에 관리.',
+    imp_row2_p:    '종이 포스터를 일일이 매장에 전달하면, 프로모션이 누락되는 점포가 발생할 수 있습니다. 이제 모든 지점에 통일된 마케팅 메시지를 전달하거나, 특정 지점에 특별 프로모션 게재 현황을 본사 차원에서 관리할 수 있습니다.',
+    imp_store1_title: '이전',
+    imp_store1_sub:   '매장마다 수동으로 배포',
+    imp_store2_title: 'Newton E-Paper',
+    imp_store2_sub:   '한 번의 업로드로 전 매장에 즉시 적용',
+    imp_row3_h:    '스케줄링 기능을 활용한 맞춤형 광고 운영',
+    imp_row3_p:    '기존의 종이 포스터 하나로는 하나의 광고 메시지만 담을 수 있었습니다. 이제는 시간대, 이벤트, 시즌 등 원하는 주기로 광고를 스케줄링 해보세요. 정적 포스터가 완전한 다이나믹 광고 슬롯으로 전환됩니다.',
+    imp_badge_p:   '하나의 디스플레이,<br>매 시간 새로운 콘텐츠.',
+    imp_shelf_h3:  '4. 이목 집중을 구매 결정으로 전환하는 신뢰감 형성',
+    imp_shelf_h4a: '고객을 끌어들이는 동적 광고,',
+    imp_shelf_h4b: '고객이 구매를 결정하게 하는 정적 광고.',
+    imp_shelf_p:   '화려한 영상 광고는 시선을 사로 잡습니다. 하지만 매대에 다가온 고객이 그 상품을 집어들고 장바구니에 담도록 하는 것은 또 다른 문제입니다. 영상 광고로 고객을 매대 앞까지 이끌었다면, 이제는 상품에 대한 정보를 찬찬히 읽어볼 수 있는 시간을 주세요. 가장 중요한 순간, 신뢰감을 부여하는 하나의 매체가 Newton E-Paper 32"입니다.',
+    imp_fn1_tag:   '디지털 사이니지',
+    imp_fn1_desc:  '이목을 끄는 광고',
+    imp_fn2_tag:   '선반 근처',
+    imp_fn2_desc:  '고객이 선반 근처로 이동',
+    imp_fn3_tag:   'Newton E-Paper 32"',
+    imp_fn3_desc:  '제품에 대한 이해도 상승',
+    imp_fn4_tag:   '구매 결정',
+    imp_fn4_desc:  '제품 구매로 연결',
+    imp_spec_cta:  '이 제품의 스펙을 더 알아보고 싶으신가요?',
+    imp_spec_dl:   '사양서 다운로드',
     /* ROI */
-    roi_tag:        'ROI 계산기',
+    roi_tag:        'THE ROI CALCULATOR',
     roi_h:          'Newton E-Paper 32"의 예상 수익을 확인하세요.',
-    roi_lead:       '매장 정보를 입력하고 예상 수익을 확인하세요.<br>포스터 벽을 반복적인 수익 창출 공간으로 전환하세요.',
+    roi_lead:       '매장 정보를 입력하고 예상 수익을 확인하세요.<br>포스터 공간이 수익으로 바뀝니다.',
     roi_l1:         '설치할 디스플레이 수 (매장당)',
     roi_l2:         '매장 수',
     roi_l4:         '디바이스 단가',
@@ -1625,23 +1629,26 @@ const T = {
     roi_out5:       '하드웨어 투자 비용',
     roi_out6:       '투자 회수 기간',
     roi_note:       '업계 평균 광고 단가를 기준으로 산출된 추정치입니다. 참고용으로만 활용하시기 바라며, 실제 결과는 광고 판매 조건에 따라 다를 수 있습니다.',
+    roi_ph:         '숫자를 입력하세요',
     roi_btn:        '문의하기',
+    roi_install:   '설치 정보',
+    roi_adrev:     '광고 수익',
     /* HOW */
-    how_tag:    '작동 방식',
+    how_tag:    'THE OPERATING METHOD',
     how_h:      '스마트폰 또는 브라우저에서 모든 디스플레이를 관리하세요.',
     how_lead:   '매장 콘텐츠를 손쉽게 관리하는 세 가지 핵심 기능.',
     how1_h: '콘텐츠 업로드',
-    how1_p: '모바일에서 업로드하거나 파일을 가져오세요. 앱이 자동으로 16:9 비율로 맞추고 SOLUM 색상 처리를 적용합니다. 라이브러리에 저장하여 캠페인 전반에 걸쳐 재사용하세요.',
+    how1_p: '모바일에서 업로드하거나 파일을 가져오세요. 앱이 자동으로 16:9 비율로 맞추고 SOLUM 컬러 프로세스를 적용합니다. 라이브러리에 저장하여 캠페인을 다시 사용할 수 있습니다.',
     how2_h: '스케줄 및 순환 설정',
-    how2_p: '디스플레이당 최대 10개의 이미지를 등록하세요. 구좌별 노출 시간을 설정하면 콘텐츠가 자동으로 순환됩니다. 디스플레이를 직접 건드릴 필요가 없습니다.',
+    how2_p: '디스플레이당 최대 10개의 이미지를 등록할 수 있습니다. 각 콘텐츠별 노출 시간을 설정하면 자동으로 반복 재생됩니다. 별도로 <br>디스플레이를 조작할 필요가 없습니다.',
     how3_h: '전 매장 캠페인 일괄 배포',
     how3_p: '단 한 번의 조작으로 모든 매장의 디스플레이에 배포됩니다. 통합 프로모션이 전 매장에서 동시에 게시됩니다.',
     how_dash_h: '전 매장을 한눈에 파악하세요.',
-    how_dash_p: 'Aims 대시보드는 모든 디스플레이의 실시간 현황을 본사에서 확인할 수 있도록 지원합니다 —<br>네트워크 연결 상태, 배터리 수준, 최근 업데이트 이력, 활성 콘텐츠까지 한 화면에서 관리하세요.',
-    app_item1: '디스플레이별 네트워크 상태 — 연결됨, 오프라인, 배터리 부족',
-    app_item2: '콘텐츠 로그 — 누가, 언제, 어느 디스플레이를 업데이트했는지 확인',
-    app_item3: '예약 배포 — 캠페인을 미리 예약',
-    app_item4: '멀티스토어 그룹화 — 지역별 독립 관리',
+    how_dash_p: 'Aims 대시보드는 모든 디스플레이의 실시간 현황을 본사에서 확인할 수 있도록 지원합니다. <br>네트워크 연결 상태, 배터리 수준, 최근 업데이트 이력, 활성 콘텐츠까지 한 화면에서 관리하세요.',
+    app_item1: '디스플레이별 네트워크 상태 : 연결됨, 오프라인, 배터리 부족',
+    app_item2: '콘텐츠 로그 : 누가, 언제, 어느 디스플레이를 업데이트했는지 확인',
+    app_item3: '예약 배포 : 캠페인을 미리 예약',
+    app_item4: '멀티스토어 그룹화 : 지역별 독립 관리',
     mode1_tag: '로컬 모드',
     mode1_h:   'BLE + NFC — Aims 계정 불필요',
     mode1_p:   '소규모 운영에 적합합니다. 블루투스 및 NFC 기반으로 작동하며,<br>클라우드 계정 없이도 콘텐츠를 완전히 관리할 수 있습니다.',
@@ -1649,93 +1656,24 @@ const T = {
     mode2_h:   'Aims SaaS — 멀티스토어 관리',
     mode2_p:   '기존 SOLUM ESL 고객은 추가 인프라 없이 즉시 연동됩니다.<br>대시보드 기반 제어, 원격 배포, 전 매장 감사 로그를 통해 효율적으로 관리하세요.',
     /* TECH */
-    tech_tag:   '기술 및 지속가능성',
-    tech_h:     '효율성의 이면에 있는 기술력.',
+    tech_tag:   'THE TECHNOLOGY & SUSTAINABILITY',
+    tech_h:     '기술로 입증된 운영 효율화',
     tech_lead:  '약 400일의 배터리 수명은 단순한 홍보 문구가 아닙니다.<br>SOLUM 독자 디스플레이 기술의 결과물로, 리테일 운영의 가능성을 새롭게 정의하는 검증된 성능입니다.',
     tech1_h:    '배터리 효율 — ESL 기술 리더십에서 비롯된 성능',
     tech1_p:    'SOLUM의 첨단 디스플레이 엔지니어링은 기존 방식보다 두 배 이상 빠르게 EPD 이미지를 안정화합니다.',
     tech_stat1: '더 빠른 이미지 최적화 (약 40초 vs 83초)',
     tech_stat2: '더 높은 전력 효율',
-    tech2_h:    '지속가능성 — 세 가지 측정 가능한 기여',
+    tech2_h:    '지속가능성 — 측정 가능한 3가지 변화',
     tech2_p:    'Newton은 리테일러의 ESG 목표에<br>직접 보고 가능한 형태로 환경적 영향을 줄입니다.',
-    eco1: '대기 모드 — 지속적인 전력 소비 없음',
-    eco2: '전원 케이블 불필요 — 전기 인프라 구축 비용 없음',
-    eco3: '종이 포스터 대체 — 인쇄 폐기물 및 배송 물류 제거',
-    reddot_h:   'Red Dot Design Award 2026',
+    eco1: '<strong>0.00W 대기전력</strong> — 지속적인 전력 소비 없음',
+    eco2: '<strong>전원 케이블 불필요</strong> — 전기 인프라 구축 비용 없음',
+    eco3: '<strong>종이 포스터 대체</strong> — 인쇄 폐기물 및 배송 물류 제거',
     reddot_p:   '기능성, 심미성, 사용성, 지속가능성 —<br>리테일 환경에서 중요한 네 가지 기준을 인정받았습니다.',
     tech_close: '<em>매장 내 모든 공간에서 새로운 가치를 창출하세요.</em>',
     /* CTA */
-    cta_h:   '공간이 <em>수익을 만들도록</em> 하세요.',
-    cta_sub: 'SOLUM 전문가에게 문의하세요. 매장 구성에 맞는 Newton 도입 방안을 함께 검토하고, 온보딩 일정을 안내해 드리며, 네트워크 전체의 수익 잠재력을 확인하실 수 있습니다.',
-    cta_ph1: '이름', cta_ph2: '성', cta_ph3: '회사 이메일',
-    cta_ph4: '회사명',   cta_ph5: '매장 수',
-    cta_sel0: '문의 목적 선택',
-    cta_sel1: '브랜드 & CPG 광고 수익',
-    cta_sel2: '운영 비용 절감',
-    cta_sel3: '두 가지 모두',
-    cta_ph6: '매장 네트워크 및 현재 매장 내 미디어 운영 현황을 알려주세요...',
+    cta_h:   '공간을 <em>수익으로 바꿀 준비가</em> 되셨나요?',
+    cta_sub: 'SOLUM 전문가에게 문의하세요. <br>매장 구성에 맞는 Newton 도입 방안을 함께 검토하고, 온보딩 일정을 안내해 드리며, 네트워크 전체의 수익 잠재력을 확인하실 수 있습니다.',
     cta_btn: '문의 보내기',
-    /* THIS IS FOR */
-    tif_tag:    'Newton E-Paper 32"는 이런 공간을 위해 존재합니다',
-    tif_h:      '브랜드가 반드시 있어야 할 바로 그 공간.',
-    tif_p1:     '브랜드는 선반에서 경쟁사보다 더 많은 시인성, 더 많은 정보, 더 강한 존재감을 원합니다. Newton E-Paper 32"가 그것을 가능하게 합니다. 매장 내 모든 사각지대를 커버하는 초저전력 디지털 POP 디스플레이입니다.',
-    tif_p3:     '브랜드에게는 가장 필요한 곳에서 유연하게 원격 관리되는 디지털 광고 유닛을, 리테일러에게는 이미 보유한 공간에서 새로운 수익 창출의 기회를 제공합니다.',
-    tif_n1_label: '브랜드 & CPG',
-    tif_n1_sub:   '선반에서 경쟁 우위를 확보해야 합니다.',
-    tif_n2_sub:   '매장 내 미디어 믹스에서 빠진 한 조각.',
-    tif_n3_label: '리테일러',
-    tif_n3_sub:   '공간은 이미 보유 중. 이제 수익을 만드세요.',
-    /* IMPACT */
-    imp_tag:       'The Impact',
-    imp_h:         '모든 공간을 수익화하세요.',
-    imp_lead:      '디지털 사이니지로 전환하기엔 비용이 너무 높고, 종이 포스터로는 유연성이 부족했던 고유동 공간들. 더 이상 수익 없이 방치하지 마세요. <br>모든 벽, 모든 통로, 모든 공간이 이제 광고 인벤토리가 됩니다.',
-    imp_spec1:     '<strong>16.4mm 슬림.</strong> 어떤 공간에도 어울립니다.',
-    imp_spec2:     '<strong>단 2.3kg.</strong> 어디든 설치 가능합니다.',
-    imp_spec3:     '<strong>배터리 구동.</strong> 배선이 필요 없습니다.',
-    imp_space1_h:  '배선이 불가능했던 공간',
-    imp_space1_p:  '입구, 에스컬레이터, 주차장 등',
-    imp_space2_h:  '대형 화면이 안전상 부담이었던 공간',
-    imp_space2_p:  '유리 벽면, 상단 엔드캡, 계산대 구역 등',
-    imp_space3_h:  '레이아웃이 자주 바뀌는 공간',
-    imp_space3_p:  '아일랜드 집기, 프로모션 선반 등',
-    imp_place_h:   '제약 없는 설치.',
-    imp_place_lead:'장착하고, 이동하고, 재설치하세요 — 표준 VESA와 다양한 액세서리로 다음 기회가 있는 곳 어디서나 광고 위치를 만들 수 있습니다.',
-    imp_mount1:    '천장 마운트',
-    imp_mount2:    '이젤 스탠드',
-    imp_mount3:    '플로어 스탠드',
-    imp_mount4:    '엔드캡 마운트',
-    imp_mount5:    '상단 마운트',
-    imp_mount6:    '선반 엣지 마운트',
-    imp_digit_h:   '모든 인쇄물을 디지털화하세요.',
-    imp_digit_lead:'며칠이 걸리던 인쇄와 수작업이 이제 단 한 번의 업로드로 대체됩니다. 시간대별, 시즌별, 매장별로 광고를 유연하게 순환할 수 있습니다.',
-    imp_row1_h:    '주간 브랜드 프로모션, 이제 간단하게.',
-    imp_row1_p:    '매주 포스터를 인쇄하고 부착하고 제거하는 작업이 필요 없습니다. 한 번만 업로드하면 끝입니다.',
-    imp_col_paper: '종이 포스터',
-    imp_step_print:  '인쇄',
-    imp_step_attach: '부착',
-    imp_step_remove: '제거',
-    imp_step_upload: '업로드',
-    imp_row2_h:    '전 매장에 일관된 콘텐츠.',
-    imp_row2_p:    '모든 지점에 프로모션을 배포하는 데 며칠이 걸렸습니다. 이제 하나의 대시보드에서 모든 매장을 한 번에 업데이트하세요.',
-    imp_row3_h:    '하나의 디스플레이에서 멀티 슬롯 광고 운영',
-    imp_row3_p:    '하나의 화면이지만, 메시지는 하나가 아닙니다. 시간대별, 이벤트별, 시즌별로 원하는 주기로 광고를 스케줄링하세요. Newton E-Paper 32"가 단일 정적 디스플레이를 완전한 다이나믹 광고 슬롯으로 전환합니다.',
-    imp_badge_p:   '여러 광고,<br>하나의 스케줄.',
-    imp_shelf_h3:  '신뢰할 수 있는 선반을 완성하세요.',
-    imp_shelf_h4a: '비디오가 고객을 끌어들인다.',
-    imp_shelf_h4b: 'E-Paper가 구매를 완성한다.',
-    imp_shelf_p:   '매장 내 비디오는 고객의 시선을 사로잡고 제품으로 안내하는 데 효과적입니다. 선반 앞에 선 고객은 자신 있는 선택을 위한 정보를 찾습니다. Newton E-Paper는 그 명확함을 제공합니다 — 항상 켜져 있고, 눈높이에, 가장 중요한 순간에.',
-    imp_fn1_tag:   '매장 내 비디오',
-    imp_fn1_desc:  '주목<br>집중',
-    imp_fn2_tag:   '선반으로 이동',
-    imp_fn2_desc:  '선반<br>트래픽 유도',
-    imp_fn3_tag:   'Newton E-Paper',
-    imp_fn3_desc:  '제품 정보<br>& 신뢰',
-    imp_fn4_tag:   '구매',
-    imp_fn4_desc:  '구매<br>완료',
-    imp_spec_cta:  '수익 계산 전에 전체 기술 사양을 확인하고 싶으신가요?',
-    imp_spec_dl:   '사양서 다운로드',
-    roi_install:   '설치 정보',
-    roi_adrev:     '광고 수익',
   },
 
   de: {
@@ -1747,16 +1685,20 @@ const T = {
     nav_tech: 'Technologie',
     nav_cta:  'Kontakt',
     /* HERO */
-    hero_tag:  'Newton E-Paper 32" — SOLUM Retail-Media-System',
     hero_h:    'Verwandeln Sie Ihre Posterflächen<br>in <em>Werbeeinnahmen.</em>',
     hero_sub:  'Newton E-Paper 32" — ein kabelloses, akkubetriebenes Digitaldisplay,<br>das statische Posterflächen in <strong>monetarisierbare Werbeinventare</strong> verwandelt.',
     hero_btn1: 'Kontakt aufnehmen',
     hero_btn2: 'Ertragspotenzial berechnen →',
-    pill1: 'Kein Stromanschluss, keine Betriebskosten',
-    pill2: 'Über 1 Jahr mit einer Akkuladung',
-    pill3: 'Ultraleicht — nur 2,3 kg',
-    pill4: 'Einfache kabellose Montage',
-    spec1: '16,4 mm dünn', spec2: '12,4 mm Rahmen', spec3: '1440 × 2560 px', spec4: 'VESA 200×200',
+    /* THIS IS FOR */
+    tif_tag:    'Wofür Newton E-Paper 32" gemacht ist',
+    tif_h:      'Genau der Platz, wo Marken präsent sein müssen.',
+    tif_p1:     'Marken wollen sich am Regal von Wettbewerbern abheben — mit mehr Sichtbarkeit, mehr Informationen und mehr Kontrolle. Newton E-Paper 32" macht das möglich. Ein ultra-energieeffizienter digitaler POP, der alle grauen Zonen Ihres Geschäfts abdeckt.',
+    tif_p3:     'Marken erhalten eine flexible, remote verwaltete digitale Werbeeinheit genau dort, wo sie gebraucht wird. Und Händler erschließen einen neuen Umsatzstrom aus Flächen, die bereits vorhanden sind — aber noch nicht monetarisiert wurden.',
+    tif_n1_label: 'Marken & CPG',
+    tif_n1_sub:   'Müssen sich am Regal von der Konkurrenz abheben.',
+    tif_n2_sub:   'Das fehlende Glied in Ihrem In-Store-Media-Mix.',
+    tif_n3_label: 'Händler',
+    tif_n3_sub:   'Besitzen die Fläche bereits. Jetzt den Umsatz.',
     /* OPPORTUNITY */
     opp_tag:         'Die Chance',
     opp_h:           'Ungenutzte Flächen im Geschäft aktivieren.',
@@ -1777,26 +1719,59 @@ const T = {
     prob2_h:      'Digitale Beschilderung: kostspielig, komplex und schwer skalierbar',
     prob2_p:      'Displays benötigen Strom, Installation und laufende Wartung. Frequenzstarke Retailflächen ohne elektrische Infrastruktur bleiben häufig ungenutzt.',
     prob_verdict: 'Was wäre, wenn <em>ein neues Display Werbung überall im Geschäft — ganz ohne Aufwand — ermöglichen könnte?</em>',
-    /* USE CASES */
-    uc_tag:  'Anwendungsfälle',
-    uc_h:    'Jede Posterfläche aktivieren — und in Umsatz verwandeln.',
-    uc_lead: 'Genau dann, wenn Kunden Informationen benötigen. Ansprechende Inhalte, stets in Reichweite.',
-    uc1_badge: 'Neue Einnahmequelle',
-    uc1_num: '01', uc1_h: 'Marken- & CPG-Werbung',
-    uc1_p:   'Marken möchten bereits Flächen neben ihren Produkten nutzen. Newton E-Paper 32" wandelt diese Flächen in digital verwaltete Werbeeinheiten um. Bestehende Markenpartnerschaften werden zu wiederkehrenden Werbeeinnahmen.',
-    uc1_tag: 'Markenpartnerschaften in Werbeeinnahmen umwandeln.',
-    uc2_num: '02', uc2_h: 'Wöchentliche Promo-Flyer',
-    uc2_p:   'Ersetzen Sie gedruckte Wochenflyer durch ein einziges Remote-Update. Liefern Sie Promotions zum richtigen Zeitpunkt — und eliminieren Sie Druck-, Liefer- und Austauschkosten.',
-    uc2_tag: 'Wöchentliche Aktionen ohne Druckkosten.',
-    uc3_num: '03', uc3_h: 'Mitgliedschafts- & Saisonkampagnen',
-    uc3_p:   'Übermitteln Sie identische Inhalte von der Zentrale gleichzeitig an alle Filialen. Neue Mitgliedervorteile sind ab dem ersten Tag überall verfügbar — ohne ein einziges Plakat zu versenden.',
-    uc3_tag: 'Zentral gesteuerte Updates in allen Filialen.',
-    uc4_num: '04', uc4_h: 'Endkappen & stromlose Regale',
-    uc4_p:   'Endkappen zählen zu den wertvollsten Werbeflächen im Handel — haben jedoch selten Stromanschluss. Mit einer Standard-VESA-Halterung lässt sich Newton E-Paper 32" schnell und flexibel in verschiedensten Retailbereichen installieren.',
-    uc4_tag: 'Hochwertige Promotionsflächen digitalisieren.',
-    uc5_num: '05', uc5_h: 'Eingänge, Rolltreppen & Parkhäuser',
-    uc5_p:   'Frequenzstarke, aber schwer zu verkabelnde Bereiche. Mit 2,3 kg Gewicht und Akkubetrieb platzieren Sie Displays überall dort, wo der Kundenfluss am stärksten ist. Saisonale Umpositionierungen sind ohne zusätzliche Elektroinstallation möglich.',
-    uc5_tag: 'Hohe Frequenz. Kein Kabel. Keine Grenzen.',
+    /* IMPACT */
+    imp_tag:       'The Impact',
+    imp_h:         '1. Jede Fläche monetarisieren.',
+    imp_lead:      'Frequenzstarke Flächen — zu teuer für Digital Signage, zu unflexibel für Papier. Lassen Sie diese Potenziale nicht ungenutzt. <br>Jede Wand, jeder Gang, jede Fläche — jetzt Werbeinventar.',
+    imp_spec1:     '<strong>16,4 mm schlank.</strong> Passt in jeden Raum.',
+    imp_spec2:     '<strong>Nur 2,3 kg.</strong> Überall platzierbar.',
+    imp_spec3:     '<strong>Akkubetrieben.</strong> Keine Verkabelung erforderlich.',
+    imp_space1_h:  'Wo Verkabelung nie eine Option war',
+    imp_space1_p:  'Eingänge, Rolltreppen, Parkhäuser u. v. m.',
+    imp_space2_h:  'Wo schwere Displays ein Sicherheitsrisiko darstellten',
+    imp_space2_p:  'Glaswände, Endkappen oben, Kassenzonen u. v. m.',
+    imp_space3_h:  'Wo sich Layouts ständig ändern',
+    imp_space3_p:  'Freistehende Aufsteller, Aktionsregale u. v. m.',
+    imp_place_h:   '2. Platzieren ohne Grenzen.',
+    imp_place_lead:'Montieren, verschieben, neu montieren — mit Standard-VESA und einer Vielzahl von Zubehörteilen lassen sich Werbeplätze überall dort schaffen, wo die nächste Chance wartet.',
+    imp_mount1:    'Deckenmontage',
+    imp_mount2:    'Staffelei-Ständer',
+    imp_mount3:    'Bodenständer',
+    imp_mount4:    'Endkappen-Montage',
+    imp_mount5:    'Obere Montage',
+    imp_mount6:    'Regalkantenhalterung',
+    imp_digit_h:   '3. Jeden Druck digitalisieren.',
+    imp_digit_lead:'Was früher tagelangen Druck- und Handarbeitsaufwand bedeutete, erfordert jetzt nur noch einen einzigen Upload — mit der Flexibilität, Anzeigen stündlich, saisonal oder filialspezifisch zu rotieren.',
+    imp_row1_h:    'Wöchentliche Markenaktionen — vereinfacht.',
+    imp_row1_p:    'Kein Drucken, Aufhängen und Abnehmen von Plakaten mehr jede Woche. Einmal hochladen — fertig.',
+    imp_col_paper: 'Papier',
+    imp_step_print:  'Drucken',
+    imp_step_attach: 'Anbringen',
+    imp_step_remove: 'Entfernen',
+    imp_step_upload: 'Hochladen',
+    imp_row2_h:    'Einheitliche Inhalte in allen Filialen.',
+    imp_row2_p:    'Promotions an alle Standorte auszuspielen dauerte früher Tage. Jetzt alle Filialen auf einmal aktualisieren — aus einem einzigen Dashboard.',
+    imp_store1_title: 'Vorher',
+    imp_store1_sub:   'Manuelle Verteilung, Filiale für Filiale',
+    imp_store2_title: 'Newton E-Paper',
+    imp_store2_sub:   'Ein Upload — alle Filialen, sofort',
+    imp_row3_h:    'Multi-Slot-Anzeigen über ein Display aktivieren',
+    imp_row3_p:    'Ein Bildschirm, aber nie nur eine Botschaft. Anzeigen im gewünschten Rhythmus planen — stundenweise, eventbezogen oder saisonal. Newton E-Paper 32" verwandelt ein einzelnes statisches Display in einen vollständig dynamischen Werbeplatz.',
+    imp_badge_p:   'Mehrere Anzeigen,<br>ein Zeitplan.',
+    imp_shelf_h3:  '4. Vertrauenswürdige Regalpräsenz schaffen.',
+    imp_shelf_h4a: 'Video zieht Kunden an.',
+    imp_shelf_h4b: 'E-Paper schließt den Kauf ab.',
+    imp_shelf_p:   'In-Store-Video ist effektiv darin, Aufmerksamkeit zu erregen und Käufer zu Ihrem Produkt zu führen. Am Regal suchen diese Käufer nach Informationen für eine sichere Entscheidung. Newton E-Paper liefert diese Klarheit — immer eingeschaltet, auf Augenhöhe, genau im richtigen Moment.',
+    imp_fn1_tag:   'In-Store-Video',
+    imp_fn1_desc:  'Zieht<br>Aufmerksamkeit',
+    imp_fn2_tag:   'Regalbesuch',
+    imp_fn2_desc:  'Steigert<br>Regalfrequenz',
+    imp_fn3_tag:   'Newton E-Paper',
+    imp_fn3_desc:  'Produktinfo<br>& Vertrauen',
+    imp_fn4_tag:   'Kauf',
+    imp_fn4_desc:  'Kaufabschluss<br>erreicht',
+    imp_spec_cta:  'Möchten Sie vor der Berechnung die vollständigen technischen Daten einsehen?',
+    imp_spec_dl:   'Datenblatt herunterladen',
     /* ROI */
     roi_tag:        'ROI-Rechner',
     roi_h:          'Berechnen Sie Ihr Ertragspotenzial mit Newton E-Paper 32".',
@@ -1815,7 +1790,10 @@ const T = {
     roi_out5:       'Hardware-Investition',
     roi_out6:       'Amortisationszeitraum',
     roi_note:       'Schätzungen basieren auf branchenüblichen Werbepreisen. Nur zur Orientierung. Tatsächliche Ergebnisse können je nach Verkaufsbedingungen abweichen.',
+    roi_ph:         'Zahl eingeben',
     roi_btn:        'Kontakt aufnehmen',
+    roi_install:   'Installation',
+    roi_adrev:     'Werbeeinnahmen',
     /* HOW */
     how_tag:    'Funktionsweise',
     how_h:      'Alle Displays vom Smartphone oder Browser aus verwalten.',
@@ -1848,84 +1826,15 @@ const T = {
     tech_stat2: 'höhere Energieeffizienz',
     tech2_h:    'Nachhaltigkeit — drei messbare Beiträge',
     tech2_p:    'Newton reduziert Umweltauswirkungen auf eine Weise,<br>die gegenüber ESG-Verpflichtungen der Händler berichtsfähig ist.',
-    eco1: 'Standby — kein kontinuierlicher Stromverbrauch',
-    eco2: 'Kein Netzkabel — keine laufende Elektroinfrastruktur erforderlich',
-    eco3: 'Ersetzt Papierplakate — Druckabfall und Lieferlogistik entfallen',
-    reddot_h:   'Red Dot Design Award 2026',
+    eco1: '<strong>0.00W Standby</strong> — kein kontinuierlicher Stromverbrauch',
+    eco2: '<strong>Kein Netzkabel</strong> — keine laufende Elektroinfrastruktur erforderlich',
+    eco3: '<strong>Ersetzt Papierplakate</strong> — Druckabfall und Lieferlogistik entfallen',
     reddot_p:   'Ausgezeichnet für Funktionalität, Ästhetik, Benutzerfreundlichkeit und Nachhaltigkeit —<br>die vier Kriterien, die in Retail-Umgebungen zählen.',
     tech_close: '<em>Neuen Mehrwert in jedem Bereich Ihres Geschäfts erschließen.</em>',
     /* CTA */
     cta_h:   'Bereit, Ihre Flächen <em>für sich arbeiten zu lassen?</em>',
     cta_sub: 'Sprechen Sie mit einem SOLUM-Experten. Wir analysieren Ihre Filialstruktur, erläutern den Implementierungszeitplan und zeigen Ihnen das Umsatzpotenzial Ihres Netzwerks.',
-    cta_ph1: 'Vorname', cta_ph2: 'Nachname', cta_ph3: 'Geschäftliche E-Mail',
-    cta_ph4: 'Unternehmen',   cta_ph5: 'Anzahl der Filialen',
-    cta_sel0: 'Hauptinteresse auswählen',
-    cta_sel1: 'Marken- & CPG-Werbeeinnahmen',
-    cta_sel2: 'Betriebskostensenkung',
-    cta_sel3: 'Beides',
-    cta_ph6: 'Beschreiben Sie Ihr Filialnetzwerk und Ihre aktuelle In-Store-Media-Situation...',
     cta_btn: 'Anfrage senden',
-    /* THIS IS FOR */
-    tif_tag:    'Wofür Newton E-Paper 32" gemacht ist',
-    tif_h:      'Genau der Platz, wo Marken präsent sein müssen.',
-    tif_p1:     'Marken wollen sich am Regal von Wettbewerbern abheben — mit mehr Sichtbarkeit, mehr Informationen und mehr Kontrolle. Newton E-Paper 32" macht das möglich. Ein ultra-energieeffizienter digitaler POP, der alle grauen Zonen Ihres Geschäfts abdeckt.',
-    tif_p3:     'Marken erhalten eine flexible, remote verwaltete digitale Werbeeinheit genau dort, wo sie gebraucht wird. Und Händler erschließen einen neuen Umsatzstrom aus Flächen, die bereits vorhanden sind — aber noch nicht monetarisiert wurden.',
-    tif_n1_label: 'Marken & CPG',
-    tif_n1_sub:   'Müssen sich am Regal von der Konkurrenz abheben.',
-    tif_n2_sub:   'Das fehlende Glied in Ihrem In-Store-Media-Mix.',
-    tif_n3_label: 'Händler',
-    tif_n3_sub:   'Besitzen die Fläche bereits. Jetzt den Umsatz.',
-    /* IMPACT */
-    imp_tag:       'The Impact',
-    imp_h:         'Jede Fläche monetarisieren.',
-    imp_lead:      'Frequenzstarke Flächen — zu teuer für Digital Signage, zu unflexibel für Papier. Lassen Sie diese Potenziale nicht ungenutzt. <br>Jede Wand, jeder Gang, jede Fläche — jetzt Werbeinventar.',
-    imp_spec1:     '<strong>16,4 mm schlank.</strong> Passt in jeden Raum.',
-    imp_spec2:     '<strong>Nur 2,3 kg.</strong> Überall platzierbar.',
-    imp_spec3:     '<strong>Akkubetrieben.</strong> Keine Verkabelung erforderlich.',
-    imp_space1_h:  'Wo Verkabelung nie eine Option war',
-    imp_space1_p:  'Eingänge, Rolltreppen, Parkhäuser u. v. m.',
-    imp_space2_h:  'Wo schwere Displays ein Sicherheitsrisiko darstellten',
-    imp_space2_p:  'Glaswände, Endkappen oben, Kassenzonen u. v. m.',
-    imp_space3_h:  'Wo sich Layouts ständig ändern',
-    imp_space3_p:  'Freistehende Aufsteller, Aktionsregale u. v. m.',
-    imp_place_h:   'Platzieren ohne Grenzen.',
-    imp_place_lead:'Montieren, verschieben, neu montieren — mit Standard-VESA und einer Vielzahl von Zubehörteilen lassen sich Werbeplätze überall dort schaffen, wo die nächste Chance wartet.',
-    imp_mount1:    'Deckenmontage',
-    imp_mount2:    'Staffelei-Ständer',
-    imp_mount3:    'Bodenständer',
-    imp_mount4:    'Endkappen-Montage',
-    imp_mount5:    'Obere Montage',
-    imp_mount6:    'Regalkantenhalterung',
-    imp_digit_h:   'Jeden Druck digitalisieren.',
-    imp_digit_lead:'Was früher tagelangen Druck- und Handarbeitsaufwand bedeutete, erfordert jetzt nur noch einen einzigen Upload — mit der Flexibilität, Anzeigen stündlich, saisonal oder filialspezifisch zu rotieren.',
-    imp_row1_h:    'Wöchentliche Markenaktionen — vereinfacht.',
-    imp_row1_p:    'Kein Drucken, Aufhängen und Abnehmen von Plakaten mehr jede Woche. Einmal hochladen — fertig.',
-    imp_col_paper: 'Papier',
-    imp_step_print:  'Drucken',
-    imp_step_attach: 'Anbringen',
-    imp_step_remove: 'Entfernen',
-    imp_step_upload: 'Hochladen',
-    imp_row2_h:    'Einheitliche Inhalte in allen Filialen.',
-    imp_row2_p:    'Promotions an alle Standorte auszuspielen dauerte früher Tage. Jetzt alle Filialen auf einmal aktualisieren — aus einem einzigen Dashboard.',
-    imp_row3_h:    'Multi-Slot-Anzeigen über ein Display aktivieren',
-    imp_row3_p:    'Ein Bildschirm, aber nie nur eine Botschaft. Anzeigen im gewünschten Rhythmus planen — stundenweise, eventbezogen oder saisonal. Newton E-Paper 32" verwandelt ein einzelnes statisches Display in einen vollständig dynamischen Werbeplatz.',
-    imp_badge_p:   'Mehrere Anzeigen,<br>ein Zeitplan.',
-    imp_shelf_h3:  'Vertrauenswürdige Regalpräsenz schaffen.',
-    imp_shelf_h4a: 'Video zieht Kunden an.',
-    imp_shelf_h4b: 'E-Paper schließt den Kauf ab.',
-    imp_shelf_p:   'In-Store-Video ist effektiv darin, Aufmerksamkeit zu erregen und Käufer zu Ihrem Produkt zu führen. Am Regal suchen diese Käufer nach Informationen für eine sichere Entscheidung. Newton E-Paper liefert diese Klarheit — immer eingeschaltet, auf Augenhöhe, genau im richtigen Moment.',
-    imp_fn1_tag:   'In-Store-Video',
-    imp_fn1_desc:  'Zieht<br>Aufmerksamkeit',
-    imp_fn2_tag:   'Regalbesuch',
-    imp_fn2_desc:  'Steigert<br>Regalfrequenz',
-    imp_fn3_tag:   'Newton E-Paper',
-    imp_fn3_desc:  'Produktinfo<br>& Vertrauen',
-    imp_fn4_tag:   'Kauf',
-    imp_fn4_desc:  'Kaufabschluss<br>erreicht',
-    imp_spec_cta:  'Möchten Sie vor der Berechnung die vollständigen technischen Daten einsehen?',
-    imp_spec_dl:   'Datenblatt herunterladen',
-    roi_install:   'Installation',
-    roi_adrev:     'Werbeeinnahmen',
   },
 
   ja: {
@@ -1937,16 +1846,20 @@ const T = {
     nav_tech: 'テクノロジー',
     nav_cta:  'お問い合わせ',
     /* HERO */
-    hero_tag:  'Newton E-Paper 32" — SOLUM リテールメディアシステム',
     hero_h:    'ポスタースペースを<br><em>広告収益へ</em>変える。',
     hero_sub:  'Newton E-Paper 32"は、ケーブル不要・バッテリー駆動のデジタルディスプレイです。<br>既存の静的ポスタースペースを<strong>収益化可能な広告枠</strong>へと変換します。',
     hero_btn1: 'お問い合わせ',
     hero_btn2: '収益を試算する →',
-    pill1: '電力ゼロ、ランニングコストゼロ',
-    pill2: '1回の充電で1年以上稼働',
-    pill3: 'わずか2.3kgの超軽量設計',
-    pill4: '簡単なワイヤレス設置',
-    spec1: '厚さ16.4mm', spec2: 'ベゼル12.4mm', spec3: '1440 × 2560 px', spec4: 'VESA 200×200',
+    /* THIS IS FOR */
+    tif_tag:    'Newton E-Paper 32"が対応するシーン',
+    tif_h:      'ブランドが必要としている、まさにその場所に。',
+    tif_p1:     'ブランドは棚で競合他社より目立ちたい — より高い視認性、より多くの情報、より強い存在感を求めています。Newton E-Paper 32"がそれを実現します。店舗内のあらゆるグレーゾーンをカバーする、超低電力デジタルPOPディスプレイです。',
+    tif_p3:     'ブランドには最も必要な場所で柔軟にリモート管理できるデジタル広告ユニットを。そしてリテーラーにはすでに所有しているスペースから新たな収益源を提供します。',
+    tif_n1_label: 'ブランド・CPG',
+    tif_n1_sub:   '棚での競争優位を確保する必要があります。',
+    tif_n2_sub:   '店舗内メディアミックスに欠けていたピース。',
+    tif_n3_label: 'リテーラー',
+    tif_n3_sub:   'すでにスペースを所有している。今度は収益を。',
     /* OPPORTUNITY */
     opp_tag:         'チャンス',
     opp_h:           '店舗内の未活用スペースの価値を解放する。',
@@ -1967,26 +1880,59 @@ const T = {
     prob2_h:      'デジタルサイネージ：コストが高く、スケールが難しい',
     prob2_p:      '電源工事や継続的なメンテナンスが必要であり、電気インフラのない高トラフィックエリアでは活用が困難です。',
     prob_verdict: 'しかし、<em>電源も工事も不要で、店舗のどこでも広告を運営できるとしたら？</em>',
-    /* USE CASES */
-    uc_tag:  '活用事例',
-    uc_h:    'すべてのポスタースペースを活性化し、収益へと変える。',
-    uc_lead: '顧客が情報を必要とするその瞬間に。いつでもそばにある、魅力的なコンテンツ。',
-    uc1_badge: '新たな収益源',
-    uc1_num: '01', uc1_h: 'ブランド・CPG広告',
-    uc1_p:   'ブランドはすでに自社製品の隣にスペースを求めています。Newton E-Paper 32"はその場所をリモート管理可能なデジタル広告枠へと変換します。既存のブランドパートナーシップを継続的な広告収益へと転換してください。',
-    uc1_tag: 'ブランドパートナーシップを広告収益へ。',
-    uc2_num: '02', uc2_h: '週次プロモーションチラシ',
-    uc2_p:   '印刷された週次チラシを、リモートアップデート一つで置き換えます。適切なタイミングでプロモーションを配信しながら、印刷・配送・手作業の交換コストを削減します。',
-    uc2_tag: '印刷コストなしの週次プロモーション。',
-    uc3_num: '03', uc3_h: 'メンバーシップ・シーズナルキャンペーン',
-    uc3_p:   '本部から全店舗へ、同一コンテンツを同時配信します。新しいメンバー特典が初日から全店舗で適用され、ポスターの配送は一切不要です。',
-    uc3_tag: '全店舗への一斉アップデート。',
-    uc4_num: '04', uc4_h: 'エンドキャップ・電源のない棚',
-    uc4_p:   'エンドキャップはリテールで最も広告価値の高いスペースですが、電源へのアクセスが困難な場合がほとんどです。Newton E-Paper 32"は標準VESAマウントにより、さまざまな店舗スペースに迅速かつ柔軟に設置できます。',
-    uc4_tag: '高価値プロモーションスペースのデジタル化。',
-    uc5_num: '05', uc5_h: '入口・エスカレーター・駐車場',
-    uc5_p:   '人通りは多いが配線が難しいエリアです。2.3kgの軽量バッテリー駆動で、顧客導線の要所にディスプレイを配置できます。追加の電気インフラなしに、シーズンごとに設置場所を変更できます。',
-    uc5_tag: '高トラフィック。配線不要。制限なし。',
+    /* IMPACT */
+    imp_tag:       'The Impact',
+    imp_h:         '1. すべてのスペースを収益化する。',
+    imp_lead:      'デジタルサイネージには費用がかかりすぎ、紙では柔軟性が足りなかった高トラフィックエリア。収益化されないまま放置するのはもったいない。<br>すべての壁、すべての通路、すべての面が広告枠になります。',
+    imp_spec1:     '<strong>16.4mmスリム。</strong>どんな空間にも馴染みます。',
+    imp_spec2:     '<strong>わずか2.3kg。</strong>どこにでも設置できます。',
+    imp_spec3:     '<strong>バッテリー駆動。</strong>配線は不要です。',
+    imp_space1_h:  '配線が不可能だったエリア',
+    imp_space1_p:  '入口、エスカレーター、駐車場など',
+    imp_space2_h:  '重いディスプレイが安全上の問題だったエリア',
+    imp_space2_p:  'ガラス壁面、頭上エンドキャップ、レジ周辺など',
+    imp_space3_h:  'レイアウトが頻繁に変わるエリア',
+    imp_space3_p:  'アイランド什器、プロモーション棚など',
+    imp_place_h:   '2. 制限のない設置。',
+    imp_place_lead:'取り付け、移動、再設置 — 標準VESAと豊富なアクセサリーにより、次の機会があるどこにでも広告スペースを作り出せます。',
+    imp_mount1:    '天井マウント',
+    imp_mount2:    'イーゼルスタンド',
+    imp_mount3:    'フロアスタンド',
+    imp_mount4:    'エンドキャップマウント',
+    imp_mount5:    'トップマウント',
+    imp_mount6:    '棚エッジマウント',
+    imp_digit_h:   '3. あらゆる印刷物をデジタル化する。',
+    imp_digit_lead:'印刷と手作業に何日もかかっていた作業が、今ではたった一度のアップロードで完了します。時間帯別、季節別、店舗別に広告を柔軟に切り替えられます。',
+    imp_row1_h:    '週次ブランドプロモーション、シンプルに。',
+    imp_row1_p:    '毎週ポスターを印刷し、貼り付け、取り外す作業はもう不要です。一度アップロードするだけで完了です。',
+    imp_col_paper: '紙ポスター',
+    imp_step_print:  '印刷',
+    imp_step_attach: '貼付',
+    imp_step_remove: '取り外し',
+    imp_step_upload: 'アップロード',
+    imp_row2_h:    '全店舗で一貫したコンテンツ。',
+    imp_row2_p:    '全拠点へのプロモーション展開にはかつて何日もかかっていました。今は一つのダッシュボードから全店舗を一度に更新できます。',
+    imp_store1_title: '以前',
+    imp_store1_sub:   '店舗ごとに手動で配布',
+    imp_store2_title: 'Newton E-Paper',
+    imp_store2_sub:   '1回のアップロードで全店舗に即時反映',
+    imp_row3_h:    '1台のディスプレイからマルチスロット広告を配信',
+    imp_row3_p:    '1つの画面でも、メッセージは1つだけではありません。時間帯別、イベント別、季節別に好みのサイクルで広告をスケジューリングできます。Newton E-Paper 32"が単一の静的ディスプレイを完全なダイナミック広告枠へと変えます。',
+    imp_badge_p:   '複数の広告、<br>1つのスケジュール。',
+    imp_shelf_h3:  '4. 信頼できる棚を完成させる。',
+    imp_shelf_h4a: 'ビデオが顧客を引き寄せる。',
+    imp_shelf_h4b: 'E-Paperが購入を完結させる。',
+    imp_shelf_p:   '店舗内ビデオは注目を集め、顧客を商品へと誘導するのに効果的です。棚の前に立った顧客は、自信を持って選択するための情報を求めています。Newton E-Paperがその明確さを提供します — 常時点灯、目線の高さ、決定的な瞬間に。',
+    imp_fn1_tag:   '店内ビデオ',
+    imp_fn1_desc:  '注目<br>集中',
+    imp_fn2_tag:   '棚へ移動',
+    imp_fn2_desc:  '棚<br>トラフィック増加',
+    imp_fn3_tag:   'Newton E-Paper',
+    imp_fn3_desc:  '商品情報<br>& 信頼',
+    imp_fn4_tag:   '購入',
+    imp_fn4_desc:  '購入<br>完了',
+    imp_spec_cta:  '試算の前に詳細な技術仕様を確認しますか？',
+    imp_spec_dl:   '仕様書をダウンロード',
     /* ROI */
     roi_tag:        'ROI計算ツール',
     roi_h:          'Newton E-Paper 32"の収益ポテンシャルを試算する。',
@@ -2005,7 +1951,10 @@ const T = {
     roi_out5:       'ハードウェア投資額',
     roi_out6:       '投資回収期間',
     roi_note:       '業界平均の広告単価に基づく推定値です。あくまで参考値としてご活用ください。実際の結果は広告販売条件によって異なる場合があります。',
+    roi_ph:         '数値を入力してください',
     roi_btn:        'お問い合わせ',
+    roi_install:   '設置情報',
+    roi_adrev:     '広告収益',
     /* HOW */
     how_tag:    '仕組み',
     how_h:      'スマートフォンまたはブラウザから全ディスプレイを管理する。',
@@ -2038,84 +1987,15 @@ const T = {
     tech_stat2: '高い電力効率',
     tech2_h:    'サステナビリティ — 3つの測定可能な貢献',
     tech2_p:    'Newtonは、リテーラーのESGコミットメントに対して<br>報告可能な形で環境負荷を低減します。',
-    eco1: 'スタンバイ時 — 継続的な電力消費なし',
-    eco2: '電源ケーブル不要 — 電気インフラの継続的な設置不要',
-    eco3: '紙ポスターを代替 — 印刷廃棄物と配送物流を削減',
-    reddot_h:   'Red Dot Design Award 2026',
+    eco1: '<strong>0.00W スタンバイ時</strong> — 継続的な電力消費なし',
+    eco2: '<strong>電源ケーブル不要</strong> — 電気インフラの継続的な設置不要',
+    eco3: '<strong>紙ポスターを代替</strong> — 印刷廃棄物と配送物流を削減',
     reddot_p:   '機能性、美しさ、使いやすさ、サステナビリティ —<br>リテール環境において重要な4つの基準で評価されました。',
     tech_close: '<em>店舗内のあらゆるスペースで新たな価値を解放する。</em>',
     /* CTA */
     cta_h:   'スペースを <em>収益へと変える</em>準備はできていますか？',
     cta_sub: 'SOLUMのスペシャリストにご相談ください。店舗のレイアウトに合わせたNewtonの導入プランの策定、オンボーディングスケジュールのご案内、そしてネットワーク全体の収益ポテンシャルをご提案いたします。',
-    cta_ph1: '名', cta_ph2: '姓', cta_ph3: '会社メールアドレス',
-    cta_ph4: '会社名',   cta_ph5: '店舗数',
-    cta_sel0: 'お問い合わせ目的を選択してください',
-    cta_sel1: 'ブランド・CPG広告収益',
-    cta_sel2: '運営コスト削減',
-    cta_sel3: '両方',
-    cta_ph6: '店舗ネットワークおよび現在の店舗内メディア運用状況についてお聞かせください...',
     cta_btn: 'お問い合わせを送信',
-    /* THIS IS FOR */
-    tif_tag:    'Newton E-Paper 32"が対応するシーン',
-    tif_h:      'ブランドが必要としている、まさにその場所に。',
-    tif_p1:     'ブランドは棚で競合他社より目立ちたい — より高い視認性、より多くの情報、より強い存在感を求めています。Newton E-Paper 32"がそれを実現します。店舗内のあらゆるグレーゾーンをカバーする、超低電力デジタルPOPディスプレイです。',
-    tif_p3:     'ブランドには最も必要な場所で柔軟にリモート管理できるデジタル広告ユニットを。そしてリテーラーにはすでに所有しているスペースから新たな収益源を提供します。',
-    tif_n1_label: 'ブランド・CPG',
-    tif_n1_sub:   '棚での競争優位を確保する必要があります。',
-    tif_n2_sub:   '店舗内メディアミックスに欠けていたピース。',
-    tif_n3_label: 'リテーラー',
-    tif_n3_sub:   'すでにスペースを所有している。今度は収益を。',
-    /* IMPACT */
-    imp_tag:       'The Impact',
-    imp_h:         'すべてのスペースを収益化する。',
-    imp_lead:      'デジタルサイネージには費用がかかりすぎ、紙では柔軟性が足りなかった高トラフィックエリア。収益化されないまま放置するのはもったいない。<br>すべての壁、すべての通路、すべての面が広告枠になります。',
-    imp_spec1:     '<strong>16.4mmスリム。</strong>どんな空間にも馴染みます。',
-    imp_spec2:     '<strong>わずか2.3kg。</strong>どこにでも設置できます。',
-    imp_spec3:     '<strong>バッテリー駆動。</strong>配線は不要です。',
-    imp_space1_h:  '配線が不可能だったエリア',
-    imp_space1_p:  '入口、エスカレーター、駐車場など',
-    imp_space2_h:  '重いディスプレイが安全上の問題だったエリア',
-    imp_space2_p:  'ガラス壁面、頭上エンドキャップ、レジ周辺など',
-    imp_space3_h:  'レイアウトが頻繁に変わるエリア',
-    imp_space3_p:  'アイランド什器、プロモーション棚など',
-    imp_place_h:   '制限のない設置。',
-    imp_place_lead:'取り付け、移動、再設置 — 標準VESAと豊富なアクセサリーにより、次の機会があるどこにでも広告スペースを作り出せます。',
-    imp_mount1:    '天井マウント',
-    imp_mount2:    'イーゼルスタンド',
-    imp_mount3:    'フロアスタンド',
-    imp_mount4:    'エンドキャップマウント',
-    imp_mount5:    'トップマウント',
-    imp_mount6:    '棚エッジマウント',
-    imp_digit_h:   'あらゆる印刷物をデジタル化する。',
-    imp_digit_lead:'印刷と手作業に何日もかかっていた作業が、今ではたった一度のアップロードで完了します。時間帯別、季節別、店舗別に広告を柔軟に切り替えられます。',
-    imp_row1_h:    '週次ブランドプロモーション、シンプルに。',
-    imp_row1_p:    '毎週ポスターを印刷し、貼り付け、取り外す作業はもう不要です。一度アップロードするだけで完了です。',
-    imp_col_paper: '紙ポスター',
-    imp_step_print:  '印刷',
-    imp_step_attach: '貼付',
-    imp_step_remove: '取り外し',
-    imp_step_upload: 'アップロード',
-    imp_row2_h:    '全店舗で一貫したコンテンツ。',
-    imp_row2_p:    '全拠点へのプロモーション展開にはかつて何日もかかっていました。今は一つのダッシュボードから全店舗を一度に更新できます。',
-    imp_row3_h:    '1台のディスプレイからマルチスロット広告を配信',
-    imp_row3_p:    '1つの画面でも、メッセージは1つだけではありません。時間帯別、イベント別、季節別に好みのサイクルで広告をスケジューリングできます。Newton E-Paper 32"が単一の静的ディスプレイを完全なダイナミック広告枠へと変えます。',
-    imp_badge_p:   '複数の広告、<br>1つのスケジュール。',
-    imp_shelf_h3:  '信頼できる棚を完成させる。',
-    imp_shelf_h4a: 'ビデオが顧客を引き寄せる。',
-    imp_shelf_h4b: 'E-Paperが購入を完結させる。',
-    imp_shelf_p:   '店舗内ビデオは注目を集め、顧客を商品へと誘導するのに効果的です。棚の前に立った顧客は、自信を持って選択するための情報を求めています。Newton E-Paperがその明確さを提供します — 常時点灯、目線の高さ、決定的な瞬間に。',
-    imp_fn1_tag:   '店内ビデオ',
-    imp_fn1_desc:  '注目<br>集中',
-    imp_fn2_tag:   '棚へ移動',
-    imp_fn2_desc:  '棚<br>トラフィック増加',
-    imp_fn3_tag:   'Newton E-Paper',
-    imp_fn3_desc:  '商品情報<br>& 信頼',
-    imp_fn4_tag:   '購入',
-    imp_fn4_desc:  '購入<br>完了',
-    imp_spec_cta:  '試算の前に詳細な技術仕様を確認しますか？',
-    imp_spec_dl:   '仕様書をダウンロード',
-    roi_install:   '設置情報',
-    roi_adrev:     '広告収益',
   }
 };
 
@@ -2150,15 +2030,10 @@ function setLang(lang, btn) {
   set('a[href="https://www.solum-group.com/resources/contact-us"].nav-cta', t.nav_cta);
 
   /* HERO */
-  set('.hero-tag', t.hero_tag);
   set('#hero-h', t.hero_h);
   set('#hero-sub', t.hero_sub);
   set('a[href="https://www.solum-group.com/resources/contact-us"].btn--purple', t.hero_btn1);
   set('a[href="#roi"].btn--outline', t.hero_btn2);
-  const pills = document.querySelectorAll('.pill');
-  [t.pill1, t.pill2, t.pill3, t.pill4].forEach((txt, i) => { if (pills[i]) pills[i].textContent = txt; });
-  const specs = document.querySelectorAll('.hero-info span');
-  [t.spec1, t.spec2, t.spec3, t.spec4].forEach((txt, i) => { if (specs[i]) specs[i].textContent = txt; });
 
   /* OPPORTUNITY */
   set('#opp .tag', t.opp_tag);
@@ -2216,6 +2091,8 @@ function setLang(lang, btn) {
   set('#imp-col-paper', t.imp_col_paper);
   setAll('.imp-step-label', [t.imp_step_print, t.imp_step_attach, t.imp_step_remove, t.imp_step_upload]);
   set('#imp-row2-h', t.imp_row2_h); set('#imp-row2-p', t.imp_row2_p);
+  set('#imp-store1-title', t.imp_store1_title); set('#imp-store1-sub', t.imp_store1_sub);
+  set('#imp-store2-title', t.imp_store2_title); set('#imp-store2-sub', t.imp_store2_sub);
   set('#imp-row3-h', t.imp_row3_h); set('#imp-row3-p', t.imp_row3_p);
   set('#imp-badge-p', t.imp_badge_p);
   // Block 4
@@ -2246,6 +2123,7 @@ function setLang(lang, btn) {
   if (roiMLabels[4]) roiMLabels[4].textContent = t.roi_out5;
   if (roiMLabels[5]) roiMLabels[5].textContent = t.roi_out6;
   set('.roi-note', t.roi_note);
+  document.querySelectorAll('#roi input[type="number"]').forEach(el => { el.placeholder = t.roi_ph; });
   set('a.roi-btn', t.roi_btn);
   calc();
 
@@ -2295,12 +2173,11 @@ function setLang(lang, btn) {
   if (techBlocks[1]) {
     techBlocks[1].querySelector('h3').textContent = t.tech2_h;
     techBlocks[1].querySelector('p').innerHTML = t.tech2_p;
-    const ecoItems = techBlocks[1].querySelectorAll('.eco-item span');
-    if (ecoItems[0]) ecoItems[0].innerHTML = '<strong>0.00W</strong> ' + t.eco1;
-    if (ecoItems[1]) ecoItems[1].textContent = t.eco2;
-    if (ecoItems[2]) ecoItems[2].textContent = t.eco3;
+    const ecoItems = techBlocks[1].querySelectorAll('.eco-item-text');
+    if (ecoItems[0]) ecoItems[0].innerHTML = t.eco1;
+    if (ecoItems[1]) ecoItems[1].innerHTML = t.eco2;
+    if (ecoItems[2]) ecoItems[2].innerHTML = t.eco3;
   }
-  set('.reddot-text h4', t.reddot_h);
   set('.reddot-text p', t.reddot_p);
   set('.tech-close', t.tech_close);
 
@@ -2310,15 +2187,6 @@ function setLang(lang, btn) {
   set('#cta-btn', t.cta_btn);
 }
 
-function equalizeUcCardHeights() {
-  const cards = document.querySelectorAll('.uc-card');
-  if (window.innerWidth <= 860) { cards.forEach(c => c.style.minHeight = ''); return; }
-  cards.forEach(c => c.style.minHeight = '');
-  const max = Math.max(...Array.from(cards).map(c => c.offsetHeight));
-  cards.forEach(c => c.style.minHeight = max + 'px');
-}
-window.addEventListener('load', equalizeUcCardHeights);
-window.addEventListener('resize', equalizeUcCardHeights);
 </script>
 </body>
 </html>

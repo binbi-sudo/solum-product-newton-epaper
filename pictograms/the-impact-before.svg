@@ -1,73 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 292">
-  <rect width="280" height="292" rx="12" fill="#F0EFEF"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_레이어_1" data-name="레이어 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 280 292">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
 
-  <!-- Badge -->
-  <rect x="18" y="14" width="244" height="42" rx="8" fill="#555555"/>
-  <text x="140" y="32" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif" font-size="11.5" font-weight="700" fill="white">Before: Manual rollout</text>
-  <text x="140" y="49" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif" font-size="11.5" font-weight="700" fill="white">store by store</text>
+      .cls-2 {
+        fill: #e8e6d5;
+      }
 
-  <!-- Person icon -->
-  <circle cx="140" cy="88" r="22" stroke="#AAAAAA" stroke-width="1.5" fill="white"/>
-  <circle cx="140" cy="81" r="6.5" stroke="#888888" stroke-width="1.5" fill="none"/>
-  <path d="M126 104 C126 93 154 93 154 104" stroke="#888888" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      .cls-3, .cls-4 {
+        fill: none;
+      }
 
-  <!-- Dashed connecting lines -->
-  <line x1="140" y1="110" x2="50"  y2="158" stroke="#CCCCCC" stroke-width="1.2" stroke-dasharray="4,3"/>
-  <line x1="140" y1="110" x2="110" y2="158" stroke="#CCCCCC" stroke-width="1.2" stroke-dasharray="4,3"/>
-  <line x1="140" y1="110" x2="170" y2="158" stroke="#CCCCCC" stroke-width="1.2" stroke-dasharray="4,3"/>
-  <line x1="140" y1="110" x2="230" y2="158" stroke="#CCCCCC" stroke-width="1.2" stroke-dasharray="4,3"/>
+      .cls-4 {
+        stroke: #aaa;
+      }
 
-  <!-- ── ROW 1 (y=175): 4 ACTIVE (yellow) ── -->
-  <!-- x=50 -->
-  <rect x="37" y="163" width="26" height="4" rx="1.5" fill="#D4A017"/>
-  <rect x="39" y="166" width="22" height="14" rx="1.5" fill="#FFFBF0"/>
-  <rect x="46" y="173" width="8" height="7" rx="1" fill="#D4A017"/>
-  <!-- x=110 -->
-  <rect x="97" y="163" width="26" height="4" rx="1.5" fill="#D4A017"/>
-  <rect x="99" y="166" width="22" height="14" rx="1.5" fill="#FFFBF0"/>
-  <rect x="106" y="173" width="8" height="7" rx="1" fill="#D4A017"/>
-  <!-- x=170 -->
-  <rect x="157" y="163" width="26" height="4" rx="1.5" fill="#D4A017"/>
-  <rect x="159" y="166" width="22" height="14" rx="1.5" fill="#FFFBF0"/>
-  <rect x="166" y="173" width="8" height="7" rx="1" fill="#D4A017"/>
-  <!-- x=230 -->
-  <rect x="217" y="163" width="26" height="4" rx="1.5" fill="#D4A017"/>
-  <rect x="219" y="166" width="22" height="14" rx="1.5" fill="#FFFBF0"/>
-  <rect x="226" y="173" width="8" height="7" rx="1" fill="#D4A017"/>
+      .cls-5 {
+        fill: #e2b740;
+      }
 
-  <!-- ── ROW 2 (y=216): x=50,110 ACTIVE (yellow) / x=170,230 INACTIVE (grey) ── -->
-  <!-- x=50 active -->
-  <rect x="37" y="204" width="26" height="4" rx="1.5" fill="#D4A017"/>
-  <rect x="39" y="207" width="22" height="14" rx="1.5" fill="#FFFBF0"/>
-  <rect x="46" y="214" width="8" height="7" rx="1" fill="#D4A017"/>
-  <!-- x=110 active -->
-  <rect x="97" y="204" width="26" height="4" rx="1.5" fill="#D4A017"/>
-  <rect x="99" y="207" width="22" height="14" rx="1.5" fill="#FFFBF0"/>
-  <rect x="106" y="214" width="8" height="7" rx="1" fill="#D4A017"/>
-  <!-- x=170 inactive -->
-  <rect x="157" y="204" width="26" height="4" rx="1.5" fill="#BBBBBB"/>
-  <rect x="159" y="207" width="22" height="14" rx="1.5" fill="#EBEBEB"/>
-  <rect x="166" y="214" width="8" height="7" rx="1" fill="#BBBBBB"/>
-  <!-- x=230 inactive -->
-  <rect x="217" y="204" width="26" height="4" rx="1.5" fill="#BBBBBB"/>
-  <rect x="219" y="207" width="22" height="14" rx="1.5" fill="#EBEBEB"/>
-  <rect x="226" y="214" width="8" height="7" rx="1" fill="#BBBBBB"/>
+      .cls-6 {
+        fill: #e3e3e3;
+      }
 
-  <!-- ── ROW 3 (y=258): 4 INACTIVE (grey) ── -->
-  <!-- x=50 -->
-  <rect x="37" y="246" width="26" height="4" rx="1.5" fill="#BBBBBB"/>
-  <rect x="39" y="249" width="22" height="14" rx="1.5" fill="#EBEBEB"/>
-  <rect x="46" y="256" width="8" height="7" rx="1" fill="#BBBBBB"/>
-  <!-- x=110 -->
-  <rect x="97" y="246" width="26" height="4" rx="1.5" fill="#BBBBBB"/>
-  <rect x="99" y="249" width="22" height="14" rx="1.5" fill="#EBEBEB"/>
-  <rect x="106" y="256" width="8" height="7" rx="1" fill="#BBBBBB"/>
-  <!-- x=170 -->
-  <rect x="157" y="246" width="26" height="4" rx="1.5" fill="#BBBBBB"/>
-  <rect x="159" y="249" width="22" height="14" rx="1.5" fill="#EBEBEB"/>
-  <rect x="166" y="256" width="8" height="7" rx="1" fill="#BBBBBB"/>
-  <!-- x=230 -->
-  <rect x="217" y="246" width="26" height="4" rx="1.5" fill="#BBBBBB"/>
-  <rect x="219" y="249" width="22" height="14" rx="1.5" fill="#EBEBEB"/>
-  <rect x="226" y="256" width="8" height="7" rx="1" fill="#BBBBBB"/>
+      .cls-7 {
+        fill: #f0efef;
+      }
+
+      .cls-8 {
+        fill: #cfcfcf;
+      }
+
+      .cls-9 {
+        fill: #aaa;
+      }
+
+      .cls-10 {
+        clip-path: url(#clippath);
+      }
+    </style>
+    <clipPath id="clippath">
+      <circle class="cls-3" cx="140" cy="50.52" r="29.57"/>
+    </clipPath>
+  </defs>
+  <rect class="cls-7" width="280" height="292" rx="12" ry="12"/>
+  <g>
+    <g>
+      <rect class="cls-5" x="38.7" y="121.39" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+      <rect class="cls-2" x="40.66" y="124.34" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+      <rect class="cls-5" x="47.55" y="131.23" width="7.87" height="6.88" rx=".98" ry=".98"/>
+      <rect class="cls-5" x="97.71" y="121.39" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+      <rect class="cls-2" x="99.68" y="124.34" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+      <rect class="cls-5" x="106.56" y="131.23" width="7.87" height="6.88" rx=".98" ry=".98"/>
+      <rect class="cls-5" x="156.72" y="121.39" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+      <rect class="cls-2" x="158.69" y="124.34" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+      <rect class="cls-5" x="165.57" y="131.23" width="7.87" height="6.88" rx=".98" ry=".98"/>
+      <rect class="cls-5" x="215.73" y="121.39" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+      <rect class="cls-2" x="217.7" y="124.34" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+      <rect class="cls-5" x="224.58" y="131.23" width="7.87" height="6.88" rx=".98" ry=".98"/>
+      <g>
+        <rect class="cls-5" x="38.7" y="162.21" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+        <rect class="cls-2" x="40.66" y="165.16" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+        <rect class="cls-5" x="47.55" y="172.04" width="7.87" height="6.88" rx=".98" ry=".98"/>
+        <rect class="cls-5" x="97.71" y="162.21" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+        <rect class="cls-2" x="99.68" y="165.16" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+        <rect class="cls-5" x="106.56" y="172.04" width="7.87" height="6.88" rx=".98" ry=".98"/>
+        <rect class="cls-8" x="156.72" y="162.21" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+        <rect class="cls-6" x="158.69" y="165.16" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+        <rect class="cls-8" x="165.57" y="172.04" width="7.87" height="6.88" rx=".98" ry=".98"/>
+        <rect class="cls-8" x="215.73" y="162.21" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+        <rect class="cls-6" x="217.7" y="165.16" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+        <rect class="cls-8" x="224.58" y="172.04" width="7.87" height="6.88" rx=".98" ry=".98"/>
+      </g>
+      <g>
+        <rect class="cls-8" x="38.7" y="203.02" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+        <rect class="cls-6" x="40.66" y="205.97" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+        <rect class="cls-8" x="47.55" y="212.86" width="7.87" height="6.88" rx=".98" ry=".98"/>
+        <rect class="cls-8" x="97.71" y="203.02" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+        <rect class="cls-6" x="99.68" y="205.97" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+        <rect class="cls-8" x="106.56" y="212.86" width="7.87" height="6.88" rx=".98" ry=".98"/>
+        <rect class="cls-8" x="156.72" y="203.02" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+        <rect class="cls-6" x="158.69" y="205.97" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+        <rect class="cls-8" x="165.57" y="212.86" width="7.87" height="6.88" rx=".98" ry=".98"/>
+        <rect class="cls-8" x="215.73" y="203.02" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+        <rect class="cls-6" x="217.7" y="205.97" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+        <rect class="cls-8" x="224.58" y="212.86" width="7.87" height="6.88" rx=".98" ry=".98"/>
+      </g>
+    </g>
+    <g>
+      <rect class="cls-8" x="38.7" y="243.84" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+      <rect class="cls-6" x="40.66" y="246.79" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+      <rect class="cls-8" x="47.55" y="253.68" width="7.87" height="6.88" rx=".98" ry=".98"/>
+      <rect class="cls-8" x="97.71" y="243.84" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+      <rect class="cls-6" x="99.68" y="246.79" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+      <rect class="cls-8" x="106.56" y="253.68" width="7.87" height="6.88" rx=".98" ry=".98"/>
+      <rect class="cls-8" x="156.72" y="243.84" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+      <rect class="cls-6" x="158.69" y="246.79" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+      <rect class="cls-8" x="165.57" y="253.68" width="7.87" height="6.88" rx=".98" ry=".98"/>
+      <rect class="cls-8" x="215.73" y="243.84" width="25.57" height="3.93" rx="1.48" ry="1.48"/>
+      <rect class="cls-6" x="217.7" y="246.79" width="21.64" height="13.77" rx="1.48" ry="1.48"/>
+      <rect class="cls-8" x="224.58" y="253.68" width="7.87" height="6.88" rx=".98" ry=".98"/>
+    </g>
+  </g>
+  <g>
+    <line class="cls-4" x1="110.49" y1="121.39" x2="110.49" y2="110.9"/>
+    <line class="cls-4" x1="169.51" y1="121.39" x2="169.51" y2="110.9"/>
+    <path class="cls-4" d="M51.48,121.39v-5.49c0-2.76,2.24-5,5-5h167.04c2.76,0,5,2.24,5,5v5.49"/>
+  </g>
+  <path class="cls-4" d="M51.48,162.09v-5.49c0-2.76,2.24-5,5-5h49.01c2.76,0,5,2.24,5,5v5.49"/>
+  <line class="cls-4" x1="80.99" y1="151.6" x2="80.99" y2="110.9"/>
+  <line class="cls-4" x1="140" y1="110.9" x2="140" y2="64.95"/>
+  <g>
+    <g>
+      <path class="cls-1" d="M140,80.84c-16.72,0-30.32-13.6-30.32-30.32s13.6-30.32,30.32-30.32,30.32,13.6,30.32,30.32-13.6,30.32-30.32,30.32Z"/>
+      <path class="cls-9" d="M140,20.95c16.33,0,29.57,13.24,29.57,29.57s-13.24,29.57-29.57,29.57-29.57-13.24-29.57-29.57,13.24-29.57,29.57-29.57M140,19.45c-17.13,0-31.07,13.94-31.07,31.07s13.94,31.07,31.07,31.07,31.07-13.94,31.07-31.07-13.94-31.07-31.07-31.07h0Z"/>
+    </g>
+    <g class="cls-10">
+      <g>
+        <circle class="cls-9" cx="140" cy="41.23" r="8.66"/>
+        <circle class="cls-9" cx="140" cy="72.38" r="18.5"/>
+      </g>
+    </g>
+  </g>
 </svg>
